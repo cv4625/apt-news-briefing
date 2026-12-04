@@ -163,4 +163,229 @@ export class BriefingStorage {
 
     if (this.mode === "firebase" && this.db && this.fs) {
       try {
-        const { doc, setDoc } =
+        const { doc, setDoc } = this.fs;
+        const ref = doc(
+          this.db,
+          FIRESTORE_PATHS.bookmarksCollection,
+          record.id
+        );
+        await setDoc(ref, record, { merge: true });
+      } catch (err) {
+        console.warn("[Storage] Firestore 북마크 저장 실패:", err);
+        this._fallbackToLocal("로컬 저장 모드 (클라우드 저장 오류)");
+      }
+    }
+    return record;
+  }
+
+  async removeBookmark(articleId) {
+    this.bookmarksMap.delete(articleId);
+    this._saveBookmarksToLocal();
+    this._emitBookmarks();
+
+    if (this.mode === "firebase" && this.db && this.fs) {
+      try {
+        const { doc, deleteDoc } = this.fs;
+        const ref = doc(
+          this.db,
+          FIRESTORE_PATHS.bookmarksCollection,
+          articleId
+        );
+        await deleteDoc(ref);
+      } catch (err) {
+        console.warn("[Storage] Firestore 북마크 삭제 실패:", err);
+        this._fallbackToLocal("로컬 저장 모드 (클라우드 삭제 오류)");
+      }
+    }
+  }
+
+  async updateBookmarkMemo(articleId, memoText) {
+    const existing = this.bookmarksMap.get(articleId);
+    if (!existing) return;
+
+    const trimmed = (memoText || "").trim();
+    const updated = {
+      ...existing,
+      memo: trimmed,
+      memoUpdatedAt: new Date().toISOString(),
+    };
+
+    this.bookmarksMap.set(articleId, updated);
+    this._saveBookmarksToLocal();
+    this._emitBookmarks();
+
+    if (this.mode === "firebase" && this.db && this.fs) {
+      try {
+        const { doc, setDoc } = this.fs;
+        const ref = doc(
+          this.db,
+          FIRESTORE_PATHS.bookmarksCollection,
+          articleId
+        );
+        await setDoc(
+          ref,
+          { memo: trimmed, memoUpdatedAt: updated.memoUpdatedAt },
+          { merge: true }
+        );
+      } catch (err) {
+        console.warn("[Storage] Firestore 메모 저장 실패:", err);
+        this._fallbackToLocal("로컬 저장 모드 (클라우드 메모 저장 오류)");
+      }
+    }
+  }
+
+  async markAsRead(articleId) {
+    if (!articleId || this.readIds.has(articleId)) return;
+
+    this.readIds.add(articleId);
+    this._trimReadHistory();
+    this._saveReadIdsToLocal();
+    this._emitReadIds();
+
+    if (this.mode === "firebase" && this.db && this.fs) {
+      try {
+        const { doc, setDoc, arrayUnion } = this.fs;
+        const ref = doc(
+          this.db,
+          FIRESTORE_PATHS.metaCollection,
+          FIRESTORE_PATHS.readHistoryDoc
+        );
+        await setDoc(
+          ref,
+          {
+            ids: arrayUnion(articleId),
+            updatedAt: new Date().toISOString(),
+          },
+          { merge: true }
+        );
+      } catch (err) {
+        console.warn("[Storage] Firestore 읽음 표시 저장 실패:", err);
+        this._fallbackToLocal("로컬 저장 모드 (클라우드 읽음 저장 오류)");
+      }
+    }
+  }
+
+  async markAsUnread(articleId) {
+    if (!articleId || !this.readIds.has(articleId)) return;
+
+    this.readIds.delete(articleId);
+    this._saveReadIdsToLocal();
+    this._emitReadIds();
+
+    if (this.mode === "firebase" && this.db && this.fs) {
+      try {
+        const { doc, setDoc, arrayRemove } = this.fs;
+        const ref = doc(
+          this.db,
+          FIRESTORE_PATHS.metaCollection,
+          FIRESTORE_PATHS.readHistoryDoc
+        );
+        await setDoc(
+          ref,
+          {
+            ids: arrayRemove(articleId),
+            updatedAt: new Date().toISOString(),
+          },
+          { merge: true }
+        );
+      } catch (err) {
+        console.warn("[Storage] Firestore 읽음 해제 실패:", err);
+      }
+    }
+  }
+
+  getBookmarksList() {
+    return Array.from(this.bookmarksMap.values()).sort((a, b) =>
+      (b.savedAt || "").localeCompare(a.savedAt || "")
+    );
+  }
+
+  isBookmarked(articleId) {
+    return this.bookmarksMap.has(articleId);
+  }
+
+  isRead(articleId) {
+    return this.readIds.has(articleId);
+  }
+
+  _fallbackToLocal(message) {
+    this._cleanupListeners();
+    this._setStatus("fallback", message);
+  }
+
+  _cleanupListeners() {
+    while (this.unsubscribers.length > 0) {
+      const unsub = this.unsubscribers.pop();
+      try {
+        unsub();
+      } catch {}
+    }
+  }
+
+  _setStatus(mode, message) {
+    this.mode = mode;
+    this.statusMessage = message;
+    this.onStatusChange({ mode, message });
+  }
+
+  _emitBookmarks() {
+    this.onBookmarksChange(this.getBookmarksList());
+  }
+
+  _emitReadIds() {
+    this.onReadIdsChange(new Set(this.readIds));
+  }
+
+  _trimReadHistory() {
+    if (this.readIds.size > MAX_READ_HISTORY) {
+      const arr = Array.from(this.readIds);
+      this.readIds = new Set(arr.slice(arr.length - MAX_READ_HISTORY));
+    }
+  }
+
+  _loadFromLocalStorage() {
+    try {
+      const rawBookmarks = localStorage.getItem(LS_BOOKMARKS_KEY);
+      if (rawBookmarks) {
+        const parsed = JSON.parse(rawBookmarks);
+        if (Array.isArray(parsed)) {
+          this.bookmarksMap = new Map(
+            parsed.filter((item) => item && item.id).map((item) => [item.id, item])
+          );
+        }
+      }
+    } catch {
+      this.bookmarksMap = new Map();
+    }
+
+    try {
+      const rawRead = localStorage.getItem(LS_READ_IDS_KEY);
+      if (rawRead) {
+        const parsed = JSON.parse(rawRead);
+        if (Array.isArray(parsed)) {
+          this.readIds = new Set(parsed);
+        }
+      }
+    } catch {
+      this.readIds = new Set();
+    }
+  }
+
+  _saveBookmarksToLocal() {
+    try {
+      localStorage.setItem(
+        LS_BOOKMARKS_KEY,
+        JSON.stringify(this.getBookmarksList())
+      );
+    } catch {}
+  }
+
+  _saveReadIdsToLocal() {
+    try {
+      localStorage.setItem(
+        LS_READ_IDS_KEY,
+        JSON.stringify(Array.from(this.readIds))
+      );
+    } catch {}
+  }
+}
