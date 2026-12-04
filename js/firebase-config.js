@@ -5,12 +5,12 @@
  */
 
 export const firebaseConfig = {
-  apiKey: "YOUR_API_KEY",
-  authDomain: "YOUR_PROJECT_ID.firebaseapp.com",
-  projectId: "YOUR_PROJECT_ID",
-  storageBucket: "YOUR_PROJECT_ID.firebasestorage.app",
-  messagingSenderId: "YOUR_MESSAGING_SENDER_ID",
-  appId: "YOUR_APP_ID",
+  apiKey: "AIzaSyCc1x_p_uqAOri5GwkL4QMeEO7q6wxx3hI",
+  authDomain: "apt-news-briefing.firebaseapp.com",
+  projectId: "apt-news-briefing",
+  storageBucket: "apt-news-briefing.firebasestorage.app",
+  messagingSenderId: "679161112230",
+  appId: "1:679161112230:web:2dbb64a3a30be987bdb667",
 };
 
 export const FIRESTORE_PATHS = {
