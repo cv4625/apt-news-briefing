@@ -474,7 +474,7 @@ function renderFeedSummaryBar(isScrapTab, count) {
     const periodLabels = {
       today: "오늘",
       "3days": "최근 3일",
-      all: "최근 14일",
+      all: "최근 5일",
     };
     const periodLabel = periodLabels[state.activePeriod] || "전체";
     const querySuffix = state.searchQuery.trim()
