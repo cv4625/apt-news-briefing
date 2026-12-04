@@ -1,0 +1,18 @@
+{
+  "name": "공동주택 관리 브리핑",
+  "short_name": "관리 브리핑",
+  "description": "공동주택 관리 실무자를 위한 데일리 관리·법령·판례 뉴스 브리핑",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#FAF9F6",
+  "theme_color": "#1E3A5F",
+  "lang": "ko",
+  "icons": [
+    {
+      "src": "./assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
