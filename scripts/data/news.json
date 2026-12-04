@@ -1,0 +1,66 @@
+{
+  "updatedAt": "2026-12-04T07:30:00+09:00",
+  "totalCount": 12,
+  "articles": [
+    {
+      "id": "a1b2c3d4e5f60001",
+      "category": "법령·제도",
+      "title": "국토부, 공동주택관리법 시행령 개정안 입법예고… 사업자선정지침 전자입찰 기준 정비",
+      "description": "",
+      "link": "https://www.hapt.co.kr/",
+      "source": "한국아파트신문",
+      "pubDate": "2026-12-04T07:10:00+09:00",
+      "fetchedAt": "2026-12-04T07:30:00+09:00"
+    },
+    {
+      "id": "a1b2c3d4e5f60002",
+      "category": "시설·안전·노무",
+      "title": "세대 소방시설 자체점검 미실시 과태료 유예 연장… 관리현장 안내 사항 점검",
+      "description": "",
+      "link": "https://www.aptn.co.kr/",
+      "source": "아파트관리신문",
+      "pubDate": "2026-12-04T06:25:00+09:00",
+      "fetchedAt": "2026-12-04T07:30:00+09:00"
+    },
+    {
+      "id": "a1b2c3d4e5f60003",
+      "category": "관리·회계",
+      "title": "장기수선계획 수시조정 절차 간소화 적용 사례… 충당금 적립요율 현실화 논의",
+      "description": "",
+      "link": "https://www.hapt.co.kr/",
+      "source": "한국아파트신문",
+      "pubDate": "2026-12-04T05:40:00+09:00",
+      "fetchedAt": "2026-12-04T07:30:00+09:00"
+    },
+    {
+      "id": "a1b2c3d4e5f60004",
+      "category": "분쟁·판례",
+      "title": "대법원 \"입주자대표회의 의결 없이 집행한 잡수입 지출, 관리규약 위반 여부 엄격 판단\"",
+      "description": "",
+      "link": "https://www.aptn.co.kr/",
+      "source": "아파트관리신문",
+      "pubDate": "2026-12-03T18:20:00+09:00",
+      "fetchedAt": "2026-12-04T07:30:00+09:00"
+    },
+    {
+      "id": "a1b2c3d4e5f60005",
+      "category": "시설·안전·노무",
+      "title": "\"민원 대응·비상 대기로 쉬지 못한 아파트 경비원 야간 휴게시간은 근로시간\"",
+      "description": "",
+      "link": "https://www.hapt.co.kr/",
+      "source": "한국아파트신문",
+      "pubDate": "2026-12-03T14:50:00+09:00",
+      "fetchedAt": "2026-12-04T07:30:00+09:00"
+    },
+    {
+      "id": "a1b2c3d4e5f60006",
+      "category": "관리·회계",
+      "title": "외부 회계감사 지적 다빈도 항목 공개… 관리비 예치금·장기수선충당금 회계처리 주의",
+      "description": "",
+      "link": "https://www.aptn.co.kr/",
+      "source": "아파트관리신문",
+      "pubDate": "2026-12-03T10:15:00+09:00",
+      "fetchedAt": "2026-12-04T07:30:00+09:00"
+    }
+  ]
+}
