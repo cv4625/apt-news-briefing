@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <title>공동주택 관리 브리핑 — 데일리 관리·법령·판례 뉴스</title>
+    <meta
+      name="description"
+      content="공동주택 관리 실무자를 위한 매일 아침 자동 수집 공동주택관리법, 장기수선, 시설안전, 입대의 판례 데일리 뉴스 브리핑"
+    />
+    <meta name="theme-color" content="#1E3A5F" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="관리 브리핑" />
+
+    <link rel="icon" type="image/svg+xml" href="./assets/icon.svg" />
+    <link rel="apple-touch-icon" href="./assets/icon.svg" />
+    <link rel="manifest" href="./manifest.json" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      as="style"
+      crossorigin
+      href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
+    />
+
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="container">
+        <div class="masthead-top">
+          <div class="masthead-brand">
+            <p class="masthead-kicker">DAILY APARTMENT MANAGEMENT BRIEFING</p>
+            <h1 class="masthead-title">공동주택 관리 브리핑</h1>
+            <div class="masthead-meta">
+              <span id="today-date">오늘 날짜</span>
+              <span class="meta-divider" aria-hidden="true">|</span>
+              <span id="last-updated">업데이트 확인 중...</span>
+            </div>
+          </div>
+
+          <button
+            type="button"
+            id="sync-pill"
+            class="sync-pill is-local"
+            aria-label="동기화 상태 안내 보기"
+          >
+            <span class="sync-dot" aria-hidden="true"></span>
+            <span id="sync-pill-text">로컬 저장 모드</span>
+          </button>
+        </div>
+
+        <div class="controls-row">
+          <div class="search-box">
+            <svg
+              class="search-icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="11" cy="11" r="8" />
+              <line x1="21" y1="21" x2="16.65" y2="16.65" />
+            </svg>
+            <label for="search-input" class="sr-only">기사 키워드 검색</label>
+            <input
+              type="search"
+              id="search-input"
+              class="search-input"
+              placeholder="제목, 언론사, 실무 메모 키워드 검색..."
+              autocomplete="off"
+            />
+            <button
+              type="button"
+              id="search-clear-btn"
+              class="search-clear"
+              aria-label="검색어 지우기"
+              hidden
+            >
+              &times;
+            </button>
+          </div>
+
+          <div
+            class="period-group"
+            id="period-group"
+            role="group"
+            aria-label="기간 필터"
+          >
+            <button
+              type="button"
+              class="period-btn"
+              data-period="today"
+              aria-pressed="false"
+            >
+              오늘
+            </button>
+            <button
+              type="button"
+              class="period-btn"
+              data-period="3days"
+              aria-pressed="false"
+            >
+              최근 3일
+            </button>
+            <button
+              type="button"
+              class="period-btn is-active"
+              data-period="all"
+              aria-pressed="true"
+            >
+              전체
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <nav class="category-bar" aria-label="뉴스 카테고리">
+      <div class="container">
+        <div class="category-scroll" id="category-tabs" role="tablist"></div>
+      </div>
+    </nav>
+
+    <main class="main-content">
+      <div class="container">
+        <div class="feed-summary-bar">
+          <div id="feed-summary-text" class="feed-summary-text">
+            기사를 불러오는 중...
+          </div>
+          <div id="feed-actions" class="feed-actions"></div>
+        </div>
+
+        <div id="scrap-notice" class="scrap-notice" hidden>
+          스크랩한 기사는 14일이 지나 일반 피드에서 사라져도 영구 보관됩니다.
+          각 기사 하단에 한 줄 실무 메모를 남기거나 JSON 파일로 백업할 수 있습니다.
+        </div>
+
+        <section
+          id="news-list"
+          class="news-list"
+          aria-live="polite"
+          aria-label="브리핑 기사 목록"
+        ></section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          본 서비스는 저작권 준수를 위해 공개된 RSS 헤드라인과 원문 링크만
+          제공하며, 기사 본문은 저장·표시하지 않습니다. 모든 기사의 저작권은 각
+          언론사에 있습니다.
+        </div>
+        <div>
+          매일 오전 07:30 (KST) 자동 업데이트 · 최근 14일 기사 보관 (스크랩은
+          영구 보관)
+        </div>
+      </div>
+    </footer>
+
+    <div
+      id="sync-modal"
+      class="modal-backdrop"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="sync-modal-title"
+      hidden
+    >
+      <div class="modal-panel">
+        <div class="modal-header">
+          <h2 id="sync-modal-title" class="modal-title">PC ↔ 스마트폰 동기화 상태</h2>
+          <button
+            type="button"
+            id="sync-modal-close"
+            class="modal-close"
+            aria-label="창 닫기"
+          >
+            &times;
+          </button>
+        </div>
+        <div id="sync-modal-body" class="modal-body"></div>
+      </div>
+    </div>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <script type="module" src="./js/app.js"></script>
+  </body>
+</html>
