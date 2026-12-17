@@ -1,16 +1,576 @@
 {
-  "updatedAt": "2026-12-17T07:58:25+09:00",
-  "totalCount": 150,
+  "updatedAt": "2026-12-18T07:56:58+09:00",
+  "totalCount": 200,
   "articles": [
     {
-      "id": "f6adc5025fa8ce5f",
-      "category": "법령·제도",
-      "title": "의무관리대상 공동주택 대상 종이팩 분리배출 의무화 실시",
+      "id": "69a385fccaa910d6",
+      "category": "시설·안전·노무",
+      "title": "아파트 택배·주차 '로봇'이 척척…주거 생활 어떻게 바뀔까",
       "description": "",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9WYjJMNjgzV2tQb2taV0ExdktkWVUtQjkwTDZzclFZSS1Bd3ZKZTN5V2lIaVRxTDlTRGc4UGhYekhmb01aRFZFSjg4cURETDhfVEJweDRTZkJ4ajNNMWNIaFR0S2hjZXBsV2c?oc=5",
-      "source": "도민연합뉴스",
-      "pubDate": "2026-12-17T06:54:50+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBoTmZfQUl1SExZUEpQOWpuRFFfYUFZZXUycXhkTnU3YmZIMFpERFA0NVZHSng4a1pfeG1WX0YtNllvdi0wa2tmTXQ3bFNGYUJtYWstekRiVHJYUmlsYklwYjFfb2JWd3VEdTJwU3d4UGNYclBt?oc=5",
+      "source": "파이낸셜포스트",
+      "pubDate": "2026-12-18T06:00:00+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "368c18568a7dee8e",
+      "category": "분쟁·판례",
+      "title": "영종구, 공동주택 65개 단지 4만2,670세대와 소통…교통·종합병원 유치 등 현안 논의",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90aC01dzFYWHZwbENvdVdnRkVXc3d5eTVuTHJ6bnd0ZnBEcWt4Y3dmLVBtaFNhbUVVZEs0SXFQMC1faXBQY2t6RHoxS3o0X2RNLWxjb1AwLVl6blJsSG9LTlpFMjhRek51QVNtVw?oc=5",
+      "source": "영종뉴스",
+      "pubDate": "2026-12-18T04:53:01+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "6c2c243f29f037ad",
+      "category": "법령·제도",
+      "title": "서왕진, 배달노동자 출입 제한 막는 '천룡인아파트 방지법' 발의",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QeEdUY0ZKODRzaGlPeWhVVm9SQ0pTSWtGdzladXVkM3VnMThOY3ZqX2l5NWNST3g4eDJHWmZSZFpDMFRZbG9mZHoyUnJXS0VvMWxxeU8xZThlT0lYWUtvU1hyUWp0T0diTVItU1Z3?oc=5",
+      "source": "국제뉴스",
+      "pubDate": "2026-12-18T03:05:28+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "6bfecd7bc2f01001",
+      "category": "관리·회계",
+      "title": "아파트 장기수선충당금, 입주 15~20년 차 가장 많아…세대당 월 3만3925원",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GSmJkNGZnZnlLbTdXRlJKblZ4WW4yeWxFb01LYTFzS3duT1dBSWtDS2ZiY0dKNzVqWTBCMHhRenRLc21rRXpnNUtfUFlrR1h5MXliaFpqXzRmV2ZuczRuVnpzUTQ5U19pSVg4bV95TUY?oc=5",
+      "source": "비즈트리뷴",
+      "pubDate": "2026-12-17T22:35:09+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "9746a05dd13f8589",
+      "category": "관리·회계",
+      "title": "안산시 상생 아파트에 아파트 63곳 동참",
+      "description": "",
+      "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170322",
+      "source": "한국아파트신문",
+      "pubDate": "2026-12-17T20:01:16+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "c09da50f8255af0a",
+      "category": "시설·안전·노무",
+      "title": "강서소방서, 스프링클러 미설치 아파트에 감지기 전달",
+      "description": "",
+      "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170321",
+      "source": "한국아파트신문",
+      "pubDate": "2026-12-17T19:55:45+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "0682a8696f70380f",
+      "category": "시설·안전·노무",
+      "title": "노원구, 공동주택 미화원 휴게환경 개선한다",
+      "description": "",
+      "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170320",
+      "source": "한국아파트신문",
+      "pubDate": "2026-12-17T19:54:42+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "59101d17b64246d7",
+      "category": "관리·회계",
+      "title": "[박종두 칼럼] ‘관리의 공정성’ ERP 운영의 공신성으로 담보해야",
+      "description": "",
+      "link": "https://www.aptn.co.kr/news/articleView.html?idxno=113526",
+      "source": "아파트관리신문",
+      "pubDate": "2026-12-17T19:31:12+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "a48b8ca2e9cc6b02",
+      "category": "법령·제도",
+      "title": "[특별기고] 자동화의 아이러니, 사유의 외주화…AI 시대, 주택관리사의 전문성을 다시 묻다",
+      "description": "",
+      "link": "https://www.aptn.co.kr/news/articleView.html?idxno=113535",
+      "source": "아파트관리신문",
+      "pubDate": "2026-12-17T19:30:36+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "e043cdf3029aef77",
+      "category": "시설·안전·노무",
+      "title": "[민원회신] 오토바이 주차 제한, 주차관리규정에 따라 운영",
+      "description": "",
+      "link": "https://www.aptn.co.kr/news/articleView.html?idxno=113522",
+      "source": "아파트관리신문",
+      "pubDate": "2026-12-17T19:30:14+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "879f1581629ee25d",
+      "category": "관리·회계",
+      "title": "[조경] 베르사유 궁, 350년 역사의 정원에 농약을 사용하지 않는다?",
+      "description": "",
+      "link": "https://www.aptn.co.kr/news/articleView.html?idxno=113516",
+      "source": "아파트관리신문",
+      "pubDate": "2026-12-17T19:27:03+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "0b042a9bbf0899b6",
+      "category": "관리·회계",
+      "title": "아파트 리모델링, 경미한 변경은 허가 대신 신고로",
+      "description": "",
+      "link": "https://www.aptn.co.kr/news/articleView.html?idxno=113527",
+      "source": "아파트관리신문",
+      "pubDate": "2026-12-17T19:26:00+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "a69377ef3f9f0a24",
+      "category": "법령·제도",
+      "title": "[사설] 감사원 감사, 규제보다 제도 개선으로 이어져야",
+      "description": "",
+      "link": "https://www.aptn.co.kr/news/articleView.html?idxno=113532",
+      "source": "아파트관리신문",
+      "pubDate": "2026-12-17T19:25:25+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "a99bc532ef3c49e9",
+      "category": "법령·제도",
+      "title": "감사원, 지자체 통한 아파트 전방위 조사 논란",
+      "description": "",
+      "link": "https://www.aptn.co.kr/news/articleView.html?idxno=113533",
+      "source": "아파트관리신문",
+      "pubDate": "2026-12-17T19:25:04+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "813c73d7356579f5",
+      "category": "법령·제도",
+      "title": "하원선 대한주택관리사협회장, 유의동 국토교통위원장과 간담회",
+      "description": "",
+      "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170319",
+      "source": "한국아파트신문",
+      "pubDate": "2026-12-17T19:03:48+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "259774507447122b",
+      "category": "관리·회계",
+      "title": "KES, 전국 아파트 장기수선충당금 분석...15~20년 차 3만3925원 ‘최다’",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5kUG9kdTlGOXFYckJ3bVNOXzVGYUF6eFZmNzMzMDJKRVFXNWgxVTNJdmFRWDhrTk5hRkJkaTlzTlVxQzNTSDZVdk9vVjdUY1lNX0lzRlNDWFgtLWIyTExhSTI5NnVudkdTUHVoOFZhNNIBckFVX3lxTE1JQ2N1U0VpeHZNbGJ6a1VzRGtSUlpUczljY2dWcndfVU5KV0RxREVpWHNvb0Iwd1ZyTlRwcWRQRFZ6MzUxYUNCNnpObFlCbXlhSi0tQlhGbXFyYno5RUhxNGhOQ1lSUm9ZUGhfUjFwQ0plZw?oc=5",
+      "source": "팝콘뉴스",
+      "pubDate": "2026-12-17T18:55:28+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "566034574d5c9687",
+      "category": "관리·회계",
+      "title": "LH, 연말 맞이 취약계층 대상 나눔 활동 펼쳐",
+      "description": "",
+      "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170316",
+      "source": "한국아파트신문",
+      "pubDate": "2026-12-17T17:40:50+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "2eef6c17640172aa",
+      "category": "관리·회계",
+      "title": "새롬주거문화지원센터, 수원 소규모 공동주택 안전지킴이 평가회의",
+      "description": "",
+      "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170315",
+      "source": "한국아파트신문",
+      "pubDate": "2026-12-17T17:39:57+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "638c78aebc5e368d",
+      "category": "관리·회계",
+      "title": "동우씨엠, 덕수복지재단에 후원금 전달",
+      "description": "",
+      "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170314",
+      "source": "한국아파트신문",
+      "pubDate": "2026-12-17T17:39:03+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "d81a78325da446ca",
+      "category": "관리·회계",
+      "title": "대주관 경남도회 서부지부, 정기총회·송년의 밤 개최",
+      "description": "",
+      "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170313",
+      "source": "한국아파트신문",
+      "pubDate": "2026-12-17T17:36:18+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "2de2848bb69ee9e3",
+      "category": "관리·회계",
+      "title": "집합건물 공동관리인 선임 결의 무효⋯관리단 신청 각하",
+      "description": "",
+      "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170312",
+      "source": "한국아파트신문",
+      "pubDate": "2026-12-17T17:28:36+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "38ac837dbe235455",
+      "category": "분쟁·판례",
+      "title": "관리직원 휴일근로수당 미지급…입대의 회장에 '벌금형 선고유예'",
+      "description": "",
+      "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170310",
+      "source": "한국아파트신문",
+      "pubDate": "2026-12-17T17:27:29+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "21b52fbc591d90d3",
+      "category": "분쟁·판례",
+      "title": "동대표 해임투표, 누가 언제 효력 다툴 수 있나",
+      "description": "",
+      "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170309",
+      "source": "한국아파트신문",
+      "pubDate": "2026-12-17T17:26:09+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "289b441928160955",
+      "category": "관리·회계",
+      "title": "아파트 덮친 소나무재선충병, 방제 시급",
+      "description": "",
+      "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170307",
+      "source": "한국아파트신문",
+      "pubDate": "2026-12-17T17:24:13+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "109a7e04a9e67985",
+      "category": "관리·회계",
+      "title": "아파트 수선충당금 5년새 46% 뛰었다",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5IaEx2Y24yajhERVZkbDAwTE83SXY5aWVWY3FKN2xUY2NzMUFPb0ZoeGtCbi01M05MT3pFZkNaMWE4Tm9TRmNiaXF5bDVQRlpkcmZRUw?oc=5",
+      "source": "매일경제",
+      "pubDate": "2026-12-17T16:59:45+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "0f756e1e8accb43f",
+      "category": "분쟁·판례",
+      "title": "인천 영종구, 공동주택 입주자대표회의 간담회…교통·의료·주거환경 개선 논의",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ESkk2bUpMSXdwZEo3ajgwaElCbWtvb29hQnlkYmRscjFETGU0TGRSMGx3OXdIY1RCSnJsd3F0dkNEQk0xZGIxb0J3SEc3MHQyMjhWTFB4UUlUUHMzQlhRV0lfbTV0Yy1KN1NIU092OA?oc=5",
+      "source": "여성종합뉴스",
+      "pubDate": "2026-12-17T16:54:56+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "9eeff54439234a3d",
+      "category": "시설·안전·노무",
+      "title": "\"왜 경비원과 라이더가 싸워야?…천룡인 아파트, 플랫폼도 책임\"",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5MT2pfYzhkY3ZMcmdWSlVxdUVKYkJxUWkxQVpEcTZ6Tkd3Mi1ZVXJ3MlRKMHg0R1EtdHFvOTFnRE95RU1sYS1wNkhWdDJiWmdYOHc?oc=5",
+      "source": "노컷뉴스",
+      "pubDate": "2026-12-17T16:49:16+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "9c027a6f9eb3ac14",
+      "category": "법령·제도",
+      "title": "“화장실로 담배 연기가 들어와요”…관리사무소가 할 수 있는 조치",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hY2MtMmNhMHJkdWo2UTl1UkVMR0VlSjllbnpTMzRCdDAwR29BZmtEN05ISElacllrZTVob01PeDVlbXRWY0RiWHVpM2FWazVKeTNtUy1tdzNuNlVVWGtfRjlVUHpJdw?oc=5",
+      "source": "비건뉴스",
+      "pubDate": "2026-12-17T16:36:07+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "d5aa997b814f5ad6",
+      "category": "법령·제도",
+      "title": "홍성군, 내년 1월부터 공동주택 종이팩 분리배출 의무화",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1sLWQ2YzIzM0l3SFRIdUJUQnZnZm5sVVVIdkoyQ0MtQmNYNW1hQjFnV2ZFZUN4MkMtblhWMU5pcFRpTl90S1ZSMHhKUEo0anY3eUhUZVViTm54R0ZzckNRVWYzQ1Y3cHlITUE?oc=5",
+      "source": "뉴스티앤티",
+      "pubDate": "2026-12-17T16:29:53+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "3895144cd31a9793",
+      "category": "법령·제도",
+      "title": "청담동 아파트 배달 갈등에…국토부, 배민·쿠팡이츠 만난다",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1xNkdGMzlBR0p1RlE1RGZLLU0zaXY4YWN4MHNWV2dDaE9PR2V2YTdjQlhTWEdoSnZnUHY2U0ZLT21BTTdFdmRHZEFwUGZYdUo2VzNqaXlTVE1kLVZhaEY1TUpOZnY?oc=5",
+      "source": "디지털데일리",
+      "pubDate": "2026-12-17T16:27:53+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "a6b3c068d1fd82a0",
+      "category": "법령·제도",
+      "title": "배달 갈등 청담동 아파트 해법은?…정부도 플랫폼도 손 놓아",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE52V184SWxnMzVmTzlKV2RmWUl2ZTByQmR1ZmE3WGNjR25QVnB6R3hqcU5vc19DSVpndGdmUVhUWnE2aG9ZYXg0b2s2cHRDVVhkWGcwcnR3?oc=5",
+      "source": "매일경제",
+      "pubDate": "2026-12-17T16:22:02+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "f7c5a314f68e40c4",
+      "category": "관리·회계",
+      "title": "충남 아산폴리텍, ‘공동주택 장기수선계획 실습’ 과정 3회차 성료",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9jWEV3cG1VM0lTYmZVOWFMT3YtV0F0ZGwtY3J0bVJ1UlBMNVFwb3N6R1hvS0twcnZ5aWdZNTV2YUFRbVpIamZqckM3U3Z3MFJNV2RDQ0tXZ2NGLXVWdkp2Z2U4UFBnWVR0WGc?oc=5",
+      "source": "충청매일",
+      "pubDate": "2026-12-17T16:15:05+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "bfb64b3910cd321e",
+      "category": "법령·제도",
+      "title": "아파트 갑질에 AI 갑질까지…배달기사 보호법 잇따라",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56b2dKRENybHhzQnRtZGdLNVBheFE5NTJHR05zZFVidFl0Zm9zT3V5TEpZbW5QTEFVdk9meDUxbU80VzRrNkx3UkxDUUwxdklCUFYxVnNoRG1rUQ?oc=5",
+      "source": "파이낸셜뉴스",
+      "pubDate": "2026-12-17T15:08:52+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "b7633f6aa2e76721",
+      "category": "분쟁·판례",
+      "title": "영종구, 공동주택 현안 해결 나선다… 입주민 목소리 행정에 담는다",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9OWlhGVXBvNVFzaG9IR2t0al9GTENuaWt6aVZRUTlSUDRpYVo3cFd6Z05sS19ydDRLUWo2YWZyMl9GLVZWSmlPU3JyOXh5US1CMDlzRlY4Y052dGdtQUdQblFjeFU0Q2UyWWxKbDA1Yk5UaEHSAXdBVV95cUxOY3ZjTkdySXBha3BoX2FHOEk2SThyRnhZY1RId2t6RnZISGxKQXlxeFk5WllIX3JIZlV0RGxoSzJOdlB5TFZOUTg0T3J4VlpwMEs3alBDR05meHRjMks2ZTNxeC1pUm5VY19uRTg3T1ZpSXBDYW13bw?oc=5",
+      "source": "뉴스프리존",
+      "pubDate": "2026-12-17T14:45:34+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "170c40d393fbca9d",
+      "category": "법령·제도",
+      "title": "조국혁신당 서왕진, ‘천룡인아파트 방지법’ 대표발의...“사유지가 노동자 차별 허가증 아냐”",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1EWHZUYV9POVFrT2VHV2tYc2tBV3dIQ1NXaGJiMndKVVRLcGU0RTVsbUdYRWZhV1ZFQjVGS2l3TG5CSHVIMVJhZXAzUEVNV3dwZG13M0Q0T3RYOGNic293dm9oZUpmTExyNGx6bGN3?oc=5",
+      "source": "에브리뉴스 EveryNews",
+      "pubDate": "2026-12-17T14:41:31+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "e141368747197dd4",
+      "category": "법령·제도",
+      "title": "“배달기사는 천룡인의 노예가 아니다“…‘천룡인아파트 방지법’ 발의",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9RMEpRMjk1dXJaV0s2Zy0zakoyX3JqN1AxZ191QWY1Z1JXZnY3SllQbFZmOVBYUjlEQlJ4OFBRalF6dkxkWXlWT0c1QWhBZUdnblM3SlNpeXhPNVh0b0tDODhSU3lGZ0I0?oc=5",
+      "source": "녹색경제신문",
+      "pubDate": "2026-12-17T14:37:31+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "fabd0445fd78c6e9",
+      "category": "법령·제도",
+      "title": "서왕진 의원, 배달노동자 아파트 출입 제한 금지법 대표발의",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9mMkNvUEFET1BFYVVPSVEyOGRURmJmVUhnRzdJTzhrTGZyQU5hRUdIQ0lJTlhUU3FMdzJWdTVxVXN5dmVScmpkcTNfakg5OVB0TG45dWNVZ2dYMjhxanVGbmkzRWNLOTZoOWxkOUFn?oc=5",
+      "source": "포커스경제",
+      "pubDate": "2026-12-17T14:31:22+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "a2f39da1d3f435a5",
+      "category": "관리·회계",
+      "title": "[아하!] 아파트 관리비, 무조건 적게 내는 게 좋을까?",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1PV0Y0ZVZ6TDVYQ1NULXV0UUpjVlctV2ZsQWdzTXc5anE4NkVHcXhWTzkyUDhJUjBWQnIwZ1BBUGdUREpzakZqNkl0UTZGejVjU25MdkhBbUQtckJRV2xWUw?oc=5",
+      "source": "프라임경제",
+      "pubDate": "2026-12-17T14:26:46+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "cd4643697ccc5f4c",
+      "category": "법령·제도",
+      "title": "동두천시, 내년부터 종이팩 별도 분리배출 의무화",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GN041eUE1UnJZc0pCX2Y3U3ZrS3drNFA3cEI2SUhfYnZqbjZjSElzc0VHYmFaaDJxNjhRazFTelZkaXJzUWV6b2hDbl9TUVZkeXpOU0dvQ2VlRDVIMG56Qzl5RkpOMkNz?oc=5",
+      "source": "일간경기",
+      "pubDate": "2026-12-17T14:26:28+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "279aa2cee6dc4c6c",
+      "category": "법령·제도",
+      "title": "충남 홍성군 의무관리대상 공동주택 대상 종이팩 분리배출 의무화 실시",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xY3lHUkd3RXNlRWxuSGVMTTYwdWc3S3UxdHhKUUJWekRzQjItTVlzU09xQjRhQ2tIY2UzVklMZWNkX3c1dHJtR3RRdmszcU1wQVR5LV9LY2ZxRmdwY1lKb3RQUTc3Q3lNcUE?oc=5",
+      "source": "충청매일",
+      "pubDate": "2026-12-17T13:55:23+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "73be0a11c5f79727",
+      "category": "분쟁·판례",
+      "title": "영종구, 제2회 공동주택 입주자대표회의 간담회 개최",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZU2MydDFpcHZaLVYzQlA1SmlDOUEzUXk0OVN6VWRGeFoxTDZjbGNSTHYwRUkzdXFNcDZmcDIxaXN2eHRnWUdqNjBWejcxc0hOZDNCM1ROZVhXUEhkYUFqWFlndF9QQVly0gFrQVVfeXFMTUQ2ek9NTnlrYm5oUk9jUXhRTVJ2bUdQYVhLV1hZbFZBbG83RXdOeFlybjY5V0VGSkdnb1dHMFlDNE9rYlktS0d1UEtkZUZ4NF9leEpEbnQzYUZod1JIUzZLaGt5UlA2LUtwazA?oc=5",
+      "source": "전국도민일보",
+      "pubDate": "2026-12-17T13:27:23+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "7b5655bbfdcb7719",
+      "category": "시설·안전·노무",
+      "title": "겨울철 화재 사각지대 없앤다…청송소방서, 공동주택·숙박시설 집중 점검",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1wTzBOMTlOa3dSQUZRcHZNZjVzYmxULW5FRVJLcVBPV2dJMVUzMV9tNFJNS3dOWE9YYmdiMUdTQUdyUEV3SHMtbDRXcHU3OVNxSU9Gc01tS1o0UmFERHh1VWN3?oc=5",
+      "source": "매일신문",
+      "pubDate": "2026-12-17T13:15:52+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "84ac2648fd4e5f97",
+      "category": "법령·제도",
+      "title": "‘평당 2억’ 넘는 아파트끼리 크게 붙었다…서로 길 막고 문 걸어 잠근 이유가",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE42SEtvc2JJd3d6R2N5UGRQZ3FTS3ExME45clA4bW1SWlJocXRhbnVJT0lEeV9qZ0oxcEw1S2FsZ2NTd1RiVGhnVHlJakxLQWpPM2fSAVNBVV95cUxQSFdWTGVrZzh1b29iQkxJR1VvVjh6VnFHUldvZnI2bi0xVHJWdmJUdFc2VDR6QWVxTDQxeDZrNWtKeGhoUUJiOVhrS21DcU1uc3RUbw?oc=5",
+      "source": "서울경제",
+      "pubDate": "2026-12-17T13:11:10+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "58809a9df74572c5",
+      "category": "분쟁·판례",
+      "title": "손화정 구청장, 정미년 앞두고 소통 행보… 공동주택 입주민과 머리 맞대",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0wSk5URFZMYTRucEQtNEhRVy1EQ1pnOVdWc3hKYTNNTDE0bHRKcG1TTmVBNDRMYUFRa3g5NTdxUUZvX3VlYW42b1JseEtKcXZZRnlPa1AwSDNMb08yTFNINkQybkV1c25NcVBnSU93?oc=5",
+      "source": "세정포커스",
+      "pubDate": "2026-12-17T12:45:53+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "911d178c050806e8",
+      "category": "분쟁·판례",
+      "title": "영종구 공동주택 주민들, 출퇴근 교통난 해소·종합병원 조기 유치 건의",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ZREZEYnNKSmxPcmxQbnY4VGVKZDNwOFFOSlgxNTBQOGZWaXdrdVNrd0R5c3F1cTk1SVBaZ2EwT2xoR0YtM1JaMjhRMmdOdlFDZzd0bzBXMnVxdnZtT0F3emJob21CTkdRb3FZd1lZamZESTljMEdzbHZVRkRJdw?oc=5",
+      "source": "더파워",
+      "pubDate": "2026-12-17T12:39:08+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "21f37c8e4cfd2e7e",
+      "category": "법령·제도",
+      "title": "광양시, 공동주택 관리·안전 법정교육 실시",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE53alp2R1Q0c1ppVVI2X2Z6Xy1QQTQ2X3hlbWw0MHE0b3JBOWxQS2ZTRmRKRzZiY2NTVTVFNUNNOEtyYkxkVlgwQ1NzYllJZ0kzYlVIbVNGVQ?oc=5",
+      "source": "더리얼뉴스",
+      "pubDate": "2026-12-17T12:36:08+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "39db1458c04e1122",
+      "category": "법령·제도",
+      "title": "서왕진 의원 '천룡인아파트 방지법' 대표발의...\"배달노동자 차별 개선\"",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1MSi1uNngwNXdaUHFfUnN4eHRJS2E3RUI4TFB2azVqdFNXNmZsYXNNTjBPQkQ0alZUdThVV2l4YjRsakhRZVROQlhxWlhLSmRnRjlrNHF3YnNHVFVsSWg5d25HQzVBMU1ad3Fz?oc=5",
+      "source": "BBS불교방송",
+      "pubDate": "2026-12-17T11:59:35+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "453764aad09ab345",
+      "category": "관리·회계",
+      "title": "아파트 연식 따라 장기수선충당금 격차…15~20년 차 가장 많아",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4wSHZweWlVZldNOFN1R1pMMWl5SE4zeDVGTnhPMjFyZVlyWUIzVjBtaFJDY1FUQUJSNVNJTHJ5aS1OeWVyQ0VIbmhuazF2T25LaFNkdlNhbWlOSjBZVWFNcFlrTjJkNll6VG5QWllYUEJ6OHM?oc=5",
+      "source": "스페셜타임스",
+      "pubDate": "2026-12-17T11:30:25+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "ef2d22dddd06907f",
+      "category": "관리·회계",
+      "title": "아파트 장기수선충당금 5년 새 45.7% 증가, 관리비의 9.7% 차지",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1fRHozUXhsYkM1aXUwMGRWcmZvZjlRNUdKM0xLcldVYS15eXRUTmJmT202WWZZcEJWWWVacG5qOTFOeGZOMUFua1l4RXJuZHRZRTlOamV4ZURHZS1tOTdJeGhtTC1LZFF0cExQTWV1TF9nd2hNdU1vRzY5Qkk?oc=5",
+      "source": "비욘드포스트",
+      "pubDate": "2026-12-17T11:16:14+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "5914cd836c8cdc40",
+      "category": "법령·제도",
+      "title": "국토부, '청담동 아파트 배달 갈등' 플랫폼 업계 의견 듣는다",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBVMVZRVlFodXFKOXZvaFlpaFRuekZ4UlhUT3dYNTVUT0h5VXpQYjBNRnlKR0V2TTIzaGFjbkhsVDRYVFd4azF4TjNYUUFpZGduckNHREhrVld6ZDBnd2t1V9IBeEFVX3lxTFBYMEFyM182RjNrc2tFazczTFdNei1hX3NPSzYtUm5mTUYtMkVkbE5GUWZrWXdNZnU3d1FYSnhOOXhMSjBsLURLWk9RMlNKNjJKM0xaTDBDOUh1TXNwNm5WTUdqSThzNmxmMHFoSGFOUk92Z1NHTjJqVQ?oc=5",
+      "source": "뉴시스",
+      "pubDate": "2026-12-17T11:10:53+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "07c97da5acb617bb",
+      "category": "법령·제도",
+      "title": "배달 오토바이 출입 막는 아파트 제동…천룡인아파트 방지법 발의",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqYkNjZExqMTloVXBhSkhVVGs3ZFkxdDNZa3lLRlFwcHZmc281R0NNaHd0REpySVBoQTdneENkSGJKZ21yWWt1V05VcUFGNDNaRGYxMkdLRlFtd9IBWEFVX3lxTE5JU1ktUHhhMm5zYnhSLTV4bTJMZk90cEhEU05ZSzlxeVFINFFYaDMwS1FnZ0RsRDJFVmxhYVRQOThoZXlMRzNVVEFkdGdwaUFXUWZPNkR0N3g?oc=5",
+      "source": "아주경제",
+      "pubDate": "2026-12-17T11:07:06+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "60637e0f8ce4798c",
+      "category": "법령·제도",
+      "title": "홍성군, 2027년 종이팩 분리배출 의무화",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA2bzUxVzc4ZkoxQVN1dGUtSU1mUTJwcm5JV0ZHMHhvUTV6OG00elFCSnp3blVjdFBiRzA1X2pMS0VTcHdURFpJSjFkaUhtY3lxb29GbF9rMmNBSHhJNU5EamxRdw?oc=5",
+      "source": "중도일보",
+      "pubDate": "2026-12-17T10:21:02+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "44cf5bc5240558fb",
+      "category": "분쟁·판례",
+      "title": "[포토뉴스]원주 단계동 라이프아파트입주자대표회의 성금 기탁",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJc0I3cTJoOENEQW5rWm12X3FDbk1qbjlMTXdCNGtEaklMUTg2TkJrYlB0b2FrTEVoMW9TWXBneEUybjNpN0tjWDFmWWVPVWlJLUhUWE9MQk9RYzA?oc=5",
+      "source": "강원일보",
+      "pubDate": "2026-12-17T10:10:29+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "81e8610a653cc965",
+      "category": "분쟁·판례",
+      "title": "양정 자이 더샵 SK VIEW, 입주민 화합·지역사회 상생 위한 공동체 활동 전개",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE15UG5fSE1PVGZuMzl5U2V1QUNpR3RXRy1lTjA4VGRrZVRhcldWYWo4TDl3UDhuaXNkeHlkU0k1TFFOdXAydE5yZUZRVFE0ZVNISWs3cUgzRHN0ZVM4WXBBTzR5blozTnBt?oc=5",
+      "source": "공감신문",
+      "pubDate": "2026-12-17T09:38:24+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "5c43ddb01f771f7d",
+      "category": "관리·회계",
+      "title": "서대문구, 공동주택 관리·공동체 활성화 우수단체 선정… 투명한 관리·이웃 소통'빛나'",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9raXVFVDZXYUxlR3VoRk15ZS1Lb1dTc0s3aEIwa1Z3TUlaOU5WYmNBSDhLX1pzWVV3NEJySHFpTjN6eHNKVWhDbTEzR2VoNEZaeExqQl9DVjFSaHZjZU9FWWc2bG_SAWhBVV95cUxNcURZbEVGT2R5UGIyMnk2YThjeUc4czVhTno0cDVrdzRTNFg4WFNDa0tVbHZnd21pRnF1VzVudFJFeHpRNmN5N2Rnc2l0STRiUEtjV3VWZ3pFRE9MUGEtVndFYjhRdl9TSw?oc=5",
+      "source": "서울복지신문",
+      "pubDate": "2026-12-17T09:20:30+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "f4aabdaf42d5df0b",
+      "category": "관리·회계",
+      "title": "20년 넘은 아파트보다 더 걷는다…관리비 속 '이 돈' 뭐길래",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qUURlSm13bGQ3em1sQ2EzWUFVMTFkT01xalJZemd2Sk5NN2FUYjFYVDlOTGF5YU1xTmU4YlBBTTU5anlxbGdyQ056QjExLXZEUFFoTFpLQjJXQQ?oc=5",
+      "source": "한국경제",
+      "pubDate": "2026-12-17T08:47:09+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "193f551cf372906c",
+      "category": "시설·안전·노무",
+      "title": "구리소방서, 공동주택 관계인 대상 맞춤형 소방안전교육 실시",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4OThGWlctTi1JU3FfREZ2ZElRbkx1aG1YN1cwLXpSZVpxT1lBQkMtV1ZfQmp3dDRzd25JWnMyUFNWR2pNdjVSSzNvMVR6czZTRHNCR3BFUW5yaEZtR2VyYWY5bEpmcFkwTVHSAW5BVV95cUxQWUZrYzdVWExyMHFOTWxRSWRycmxDWjhnTGZud2g2bksyLTFzb1I3aS1waFdjTWh2OHd0X0ZtenRnNDFRNC1nLUhLZlBrVGdJUEctMG1OQ3VYTllqVWhjQmZ5SUF1ZFJyUHhkdGRmQQ?oc=5",
+      "source": "세이프투데이",
+      "pubDate": "2026-12-17T07:37:57+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "9b08c7b50280bbe8",
@@ -20,7 +580,7 @@
       "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170306",
       "source": "한국아파트신문",
       "pubDate": "2026-12-17T02:55:31+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "920ddcc90c8334bf",
@@ -30,7 +590,7 @@
       "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170305",
       "source": "한국아파트신문",
       "pubDate": "2026-12-17T00:57:02+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "80dc6f57c4345f2b",
@@ -40,17 +600,7 @@
       "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170304",
       "source": "한국아파트신문",
       "pubDate": "2026-12-17T00:32:48+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
-    },
-    {
-      "id": "7506a2d8f1baca6f",
-      "category": "분쟁·판례",
-      "title": "'라이더 출입' 막은 청담 아파트, 경찰에 '집회 막아달라' 공문",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE81ZG5XV2RrS0lKSWxfODJIbGtLZWlrZ1h1VXRfN2htNVBfUUhteU9zSUhUUUZZZnlwRlFHZ3ROXzIxU3oyWk12YTNuU09OVHZXblRTQlRmY0Fpekx3ZTdWRHpJQWpMTUxsQVBR?oc=5",
-      "source": "프레시안",
-      "pubDate": "2026-12-16T19:59:13+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "4c2e254790c038ec",
@@ -60,7 +610,7 @@
       "link": "https://www.aptn.co.kr/news/articleView.html?idxno=113525",
       "source": "아파트관리신문",
       "pubDate": "2026-12-16T19:56:34+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "3ddb8282a2088418",
@@ -70,7 +620,7 @@
       "link": "https://www.aptn.co.kr/news/articleView.html?idxno=113528",
       "source": "아파트관리신문",
       "pubDate": "2026-12-16T19:55:40+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "96e0c745cf407f13",
@@ -80,7 +630,7 @@
       "link": "https://www.aptn.co.kr/news/articleView.html?idxno=113515",
       "source": "아파트관리신문",
       "pubDate": "2026-12-16T19:55:18+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "a109f1947a9997cc",
@@ -90,7 +640,7 @@
       "link": "https://www.aptn.co.kr/news/articleView.html?idxno=113529",
       "source": "아파트관리신문",
       "pubDate": "2026-12-16T19:54:52+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "45bcca705f671f19",
@@ -100,7 +650,7 @@
       "link": "https://www.aptn.co.kr/news/articleView.html?idxno=113510",
       "source": "아파트관리신문",
       "pubDate": "2026-12-16T19:54:35+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "e5d04d1baa4e0cf3",
@@ -110,7 +660,7 @@
       "link": "https://www.aptn.co.kr/news/articleView.html?idxno=113509",
       "source": "아파트관리신문",
       "pubDate": "2026-12-16T19:54:11+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "422f89396a7a3244",
@@ -120,7 +670,7 @@
       "link": "https://www.aptn.co.kr/news/articleView.html?idxno=113502",
       "source": "아파트관리신문",
       "pubDate": "2026-12-16T19:53:55+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "e9592baa23145eba",
@@ -130,17 +680,7 @@
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1zdGsyeXVUcnN0VkZRRndrWlotTjhJVm9sM3Nmc20tZHA0TFF1LUQxb1YtRG8yQ2JvV0FSRDVfcUw1RmktenBESHJrUkxjOHBxQnJyRlBsR1N4VlBOdi1va9IBeEFVX3lxTE9zcmZ1OUZrZnFrMDczV0wtLWVqM1ByODc3QlpTYi11ZXNWd1h5RVNPaGdqcm9ILVFDR1dMYldvTEhyMUNWWUktYnZRaDFfOTU3U3k1alFpUmp1UmFyTXNhcFd3YWNENGJxdU1aRWRYQWRpb3VJa29fUg?oc=5",
       "source": "뉴시스",
       "pubDate": "2026-12-16T19:08:45+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
-    },
-    {
-      "id": "f1c78b0a80907c70",
-      "category": "분쟁·판례",
-      "title": "[이슈&논란] \"플랫폼이 풀어라\" 청담르엘, 배민·쿠팡에 공문…라이더는 인권위 진정",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5kM2h0M25DcGgxbVhYeEMyNFdwcVM4TEZEWTA4RGc2bzRsdFZQYjVuS3JVMlpvU2plSFZGQzlHWVI3OUZkRWV2VkliRVRkOHcxVUNrUTJscGRRRndwYkh3LQ?oc=5",
-      "source": "뉴스스페이스",
-      "pubDate": "2026-12-16T18:58:50+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "960037e73723fafd",
@@ -150,7 +690,7 @@
       "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170298",
       "source": "한국아파트신문",
       "pubDate": "2026-12-16T18:54:25+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "1a735bb0c5ca0b81",
@@ -160,7 +700,7 @@
       "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170297",
       "source": "한국아파트신문",
       "pubDate": "2026-12-16T18:51:47+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "0f610f3aadf608b8",
@@ -170,7 +710,7 @@
       "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170296",
       "source": "한국아파트신문",
       "pubDate": "2026-12-16T18:50:50+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "a1caefcfe0f042c9",
@@ -180,7 +720,17 @@
       "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170295",
       "source": "한국아파트신문",
       "pubDate": "2026-12-16T18:48:32+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "f3a1c4ad689b89d2",
+      "category": "법령·제도",
+      "title": "“출입제한 없도록” 천룡인아파트 방지법 나왔다",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE00VWZ6NEthVTZILW53ZUZZc2s0ampVWkVTSl9lS2VOTU5zaHJOdm5ENi14a1d3U1pfWGtkZ3VGNUN1dlY0US1Sb1hINkREM1RSQXcxZW9MTThPYU5QeGc4Sw?oc=5",
+      "source": "헤럴드경제 미주판",
+      "pubDate": "2026-12-16T18:20:00+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "04136a8642c2bf5b",
@@ -190,7 +740,7 @@
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1QWHFNUHlGbUFDVjZERmdTUWxpSzA1NlZMRHBIQmJuOU5Oc1ZiR2tkbEFLOHBQYmtna2tySTZJdXM5WF91dVJPaG9zN2NrSG1wcUt1Vw?oc=5",
       "source": "JTBC",
       "pubDate": "2026-12-16T17:47:00+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "78fb109f25f5aacb",
@@ -200,7 +750,7 @@
       "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170294",
       "source": "한국아파트신문",
       "pubDate": "2026-12-16T17:39:28+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "08be6bfc8ca16670",
@@ -210,7 +760,7 @@
       "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170293",
       "source": "한국아파트신문",
       "pubDate": "2026-12-16T17:38:00+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "2fae0250fdd6796c",
@@ -220,7 +770,7 @@
       "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170292",
       "source": "한국아파트신문",
       "pubDate": "2026-12-16T17:37:00+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "b3d4ca2c75dabaa0",
@@ -230,17 +780,7 @@
       "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170291",
       "source": "한국아파트신문",
       "pubDate": "2026-12-16T17:36:00+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
-    },
-    {
-      "id": "3a70ac9d20b519d5",
-      "category": "분쟁·판례",
-      "title": "청담동 아파트, 배민·쿠팡에도 공문 \"플랫폼과 배달기사 문제\"",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8yRmJjRWIxckZydWt6dWRseEVFaXlzN2Q3RHNNYTRxTWtUaDdfbGVEUVZqMFVXRVVBVTQyb0lRbDZ4dnp0MnFIaUJhYWFmYnU0b3BwaWlYX0FmN3PSAWBBVV95cUxPeFFqTlVGcHN2ZXpWTGo4RjhEQlk0b3o3cnlpcFczWmJyejFmNG9UMVFJM2pTRmJfZnM2eXYwZFdMamZUVmNwTlpyOHpIeE5yMk40OVpsaUg5T0VZX0JHNzA?oc=5",
-      "source": "연합뉴스",
-      "pubDate": "2026-12-16T17:35:09+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "eef6922ecafffce8",
@@ -250,7 +790,7 @@
       "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170290",
       "source": "한국아파트신문",
       "pubDate": "2026-12-16T17:35:00+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "196536a15af6c2e2",
@@ -260,7 +800,7 @@
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE93aFRWRUNrWnU1SzZma2RoV1lhNi1XSDZpaVpMWE5FdzRsYzVIZHdDM19nMXZIWXJhTk96Q05NX0dMYzRBSFZpUmlmNm9jMG9BQ2kxZndB?oc=5",
       "source": "위키트리",
       "pubDate": "2026-12-16T17:29:00+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "b388f6aa03a12e0c",
@@ -270,7 +810,7 @@
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5pNTQzaUVHZTRnUER0dVRvcFlrWVlQb1ZDOXZ5bXRiU0RMVk9wd0lIclk0RWZ5eV9CaTYzeWxDM3NzMkFPc1JjMGFqandUVGZNSmR5QTVGSWtJTWQ3WDRCQlF5VVBtdkZ1U1lBZmhjb9IBc0FVX3lxTE4wQ2QyV21fUDA3RHBLQTFHZG0zeWg4aVE1eVprU2FpRkNWclRxUkgzRnJuSWdxM1YzMGxRRVdNdUdsYmFpQ2QweXloVGJ0RUFfcjdRckJVejZUS3VWSVNRWjF5TWtENU1WVnZyYWlCOEtiUHM?oc=5",
       "source": "시사저널",
       "pubDate": "2026-12-16T16:53:03+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "090070b46d21c9f1",
@@ -280,7 +820,7 @@
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1EdTJ2dkpDLUYxNno2NFBnc2ZNU2g5TkhrbFRMbjJvMDRXc19lbUZWMDczMmdodTJXQnh5SjROUFc1R0lFYnFXLXdXbktBQWU3dU5hWXFYdk1YZXprX0VXMjAxYTQ4cnpPN3R3eFJJY0c?oc=5",
       "source": "충청일보",
       "pubDate": "2026-12-16T16:09:11+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "4624ffbfa9345d3c",
@@ -290,7 +830,7 @@
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBrUnJJMHFDMjVlc2NNeEVsRFRtTHpmc3QxSzJUVHlIVm9ZdHRMUEh0WUUzVkpKUk9DeXhWZzdoYkhRWmNJUnJGRGc2b0lfZXFsVzBJd3E3UmZSLXhORFpyNkNKNnItajZJWTk4ZXZPZTJSOGvSAXNBVV95cUxQa1JySTBxQzI1ZXNjTXhFbERUbUx6ZnN0MUsyVFR5SFZvWXR0TFBIdFlFM1ZKSlJPQ3l4Vmc3aGJIUVpjSVJyRkRnNm9JX2VxbFcwSXdxN1JmUi14TkRacjZDSjZyLWo2SVk5OGV2T2UyUjhr?oc=5",
       "source": "한국일보",
       "pubDate": "2026-12-16T15:53:00+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "91123f234690a65b",
@@ -300,7 +840,7 @@
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE53bk9mazdEYV93OHg1dEtRa0FtZTItMmdGUU5uQzhFZGdOZ3RRRlhGenNyZmI2RWczV2Zad3BjM3JSQW5FNXhjdjZxODlmQ1BHd2RnWjBkbmVjclJKQWZCZNIBYEFVX3lxTE53bk9mazdEYV93OHg1dEtRa0FtZTItMmdGUU5uQzhFZGdOZ3RRRlhGenNyZmI2RWczV2Zad3BjM3JSQW5FNXhjdjZxODlmQ1BHd2RnWjBkbmVjclJKQWZCZA?oc=5",
       "source": "연합뉴스",
       "pubDate": "2026-12-16T15:52:41+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "f928726020e759f2",
@@ -310,7 +850,7 @@
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAwLVhZaFBmQl81SzZ1bzJOcmN2RS1hZjVOaWx6TklEYnpCWmxTejZsUWY1aFR2emRlczFiZWd1Q2JSTjFDdmxRNC1mc3B2bHRaWVFza3E0bUkyb19WR1lnYTZBX1V4NHcyNFp3?oc=5",
       "source": "소방신문",
       "pubDate": "2026-12-16T15:33:12+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "1ba9b0e65ffe889d",
@@ -320,7 +860,7 @@
       "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1McVB3Ml9oM2dpQzRNeWtGX0pHLU5ZdklhVExxdDRfWmNqeGtYdXN3UVRfT1Y3NjF2ZWlza2RmNG9uVkVxQmc?oc=5",
       "source": "FPN-소방방재신문",
       "pubDate": "2026-12-16T15:30:00+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "fe030a22626ddec7",
@@ -330,7 +870,7 @@
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdHAzUV9FVFBkSE1jVmp6aVVpRzlBM0l0eVFQUWdPbzBsSGcyR29mc0ZweVMyZV9jNXdoaGtPdnpWOS1WOTNQRExmaXFqYTZQSjBqMWtrWVphR2hSdHNhaXpWakhwXzAyakN2VnFsV0FVd0F2bVljXzJ0Rm1SLTFRUw?oc=5",
       "source": "이데일리",
       "pubDate": "2026-12-16T14:55:32+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "3ccf23e1907fe404",
@@ -340,7 +880,7 @@
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0c1BVQVJDSDZkZ0hLSHZTbXZOTF8xZ2JJYjUtSlc1QVFENE1iOEFNNGFIYnFtV2tmLW5xTnpRUnR4LTVOa1hRMzkweHkxbWRrM1ZqeXRlYzhFWTQ?oc=5",
       "source": "경기일보",
       "pubDate": "2026-12-16T14:08:37+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "3b6f7e68bdec1fe1",
@@ -350,7 +890,7 @@
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5adEFObUF0RHcwblFpR1IwLXRfcXVEQjhBcUlGVjF4RDN2d1FVQy0yd2tJcTlkZjk3YXlIbjViQXpGdVRfRWxDOFBXREdFN3FSS2pINkphdDd6bWFFVjEtRNIBeEFVX3lxTE5STkxUVkEyS1Y5N0p6cV9faDBTWHFHZFdXWS1CcW9zalhoclp6cDV2YzgzanNVdFcwUWxUUGs2QW9qZnRYR1lpZFpSSTNtVlJUdUhDUEJfT05zUFRxR01QakRyY25BNktLUDhhdjlqcjhkZ25EQzZsXw?oc=5",
       "source": "뉴시스",
       "pubDate": "2026-12-16T14:06:44+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "4231bf3083066bfd",
@@ -360,7 +900,7 @@
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTVHAzS2tXWmQwTFJRekxEaWtMc3g0eFYxWmZkQmc2OF9yRnh1ZzdHcVZvRGM1aXduV016T0hTUnFNeVVxYUlTYnIyb1hSVW0yLVFpZEVpN05KUVdsZ2dpQjlITzk5TEZKRWRR0gFvQVVfeXFMT18zWGxZWk9FWDM5OEZzNDdtc2JGazlyVWhfblhMWHpyYWdCSmU4X2wzcDFaQks4b1Y3Zy1zZENFQTgxMEN1aDh0SXEyMF9aZGZvSXBCaG1xdy12VTNYWTZGSE5vX3R5T2dVRy05SVdz?oc=5",
       "source": "핫콘뉴스",
       "pubDate": "2026-12-16T14:06:35+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "8d78cfe27a1d8103",
@@ -370,7 +910,7 @@
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9XU0s3SHk0YXNQUkZVVUFNYmlLb0dMdlhsWHVwVVJOYmhPVjN5eTJKbVdkejBfdGhKVV9McWR4a3V5QnpQQ0owLUJaYzlVOUN5SDJFMGQyT0RnVi1Rbnh0TThjNHg?oc=5",
       "source": "매일일보",
       "pubDate": "2026-12-16T12:58:16+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "22e05165109bf7e9",
@@ -380,7 +920,7 @@
       "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQemxLVHhmem53NmVtLWRIcUJXVWo3ak40Vm1oR003bF9saUxlUE8tVzI1UUlGUzRnYTgxZ0pPSUxPU3RBNWhPUGxVNjBacEpVdTdNeGtHZ1F4TUVUa1lIakhSNEJwWVFvdldwQmFiWkRSdTdnRkp6RVZzT1FZUzNRUklPSDVCRGlEMk1CTE5TWDU1N2QtQTFZcWhPYkI2cXY5TEFxQUg4RVlFWEpOWlpoT1F0MTV2TGE4c3dwSWpLZnJfa2tLVVhadmlBUGN0OUdlWERSU3lZSXQ5QmJJZ01TUUpGRDBWRmpzem4yZA?oc=5",
       "source": "지데일리",
       "pubDate": "2026-12-16T11:58:00+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "ab551a9958047c14",
@@ -390,27 +930,7 @@
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPdnZJWEhxbGp4ZGwyYlA4RXpDeTNQMlZFeW82d01TUndrXzVaZnVBTVItVVVWY01NTDh5V2Y1U2hfdnpfYmRTQWFhUlJLdGhrdXFfWGMzZ3ZucVHSAWBBVV95cUxPNDhwRURYSWc0WkstSURZTDNfM1AzSUUtX0pTYmpuLUhBRzRYcVo3WG43RlZmdkEzc01aWnVBc0loQUtUVEFKWG1yUVRtTGhWNVhqb1hEd1NMMm1RMWkzd3M?oc=5",
       "source": "연합뉴스",
       "pubDate": "2026-12-16T11:51:48+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
-    },
-    {
-      "id": "3e9901ff712a975e",
-      "category": "분쟁·판례",
-      "title": "[이 사람] 이라희솜 덕이동 하이파크시티 5단지(아이파크) 입주자대표·대지권등기협의체 주민대표",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBQa0VyaGMtT0FTUWVMZGNBYlJaZkkwemhSTnNiNGNwb2I4VElEU01LemgwYXF6TGN4R2w1TzVfaC1TVzVZNTdkLTlXREFWSHdYX19XUlN2RURLTFVPX2JoNjJn?oc=5",
-      "source": "경기신문",
-      "pubDate": "2026-12-16T11:03:09+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
-    },
-    {
-      "id": "2180ab7a6eb69b6f",
-      "category": "분쟁·판례",
-      "title": "서대문구 아파트, 투명한 관리·이웃 소통 빛났다…공동주택 우수단지 표창 수여",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HbVd6MnJQZXM4Unlfc0FJVkdOMWdFWXBGaFpmT0ZscFM4VkhyRGYweW91M0R2d0FXUXpiTEpTWkkySm41RmViTTQyMkxGV1ZNbERLaXNyVEVxVnUzWVhndjQteDl0UmhiS0FPWEJrdmY?oc=5",
-      "source": "산경일보",
-      "pubDate": "2026-12-16T10:54:32+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "d0f6543e15efe454",
@@ -420,7 +940,7 @@
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kbnQ4cHlDVlBTcDRaOU5GRmN1MDN6VHdYU0sxOC1oUmtFdFlDWDF1SzRvbGozcmFEclBVVGZzczdHX0lwZzg0VEt2QWtEclZhaHctYWFMY2dTUdIBWEFVX3lxTE9ET0VET1ZFRnkzeDFheVJNNkYyV0NDVzhZZHdGbHZydzl2SEo5YlVCM3NIODd1aHM3UTVhT1RPemdlMG1BSXVYcWdYSmVZWGk3c1pyRWhsLUo?oc=5",
       "source": "아주경제",
       "pubDate": "2026-12-16T10:37:56+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "af59514cc75b44a8",
@@ -430,7 +950,7 @@
       "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9yQjB5bWxib1JfYVA5VFV1SHpvN2pwRzVLXzk5VFRPeV9ZdS13R2VJT3dULTB3cnk2ZVdnMWdIQWMtWDY1ZHc?oc=5",
       "source": "FPN-소방방재신문",
       "pubDate": "2026-12-16T10:00:00+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "97d9183aef8092f8",
@@ -440,7 +960,7 @@
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBseGZiYWw1RVZXeV9iV2ZhWWYxTmM3cUFDU3pqT2U4LUtCSFZ0SU5ZczZ2RnNmWi04UHZUNHRrYXJWajZSOW01X0JTOW04aXdlQlVfTDBDN3JGSEc1YUxORDd2dnU?oc=5",
       "source": "중도일보",
       "pubDate": "2026-12-16T09:57:42+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "0812b1382fa81290",
@@ -450,17 +970,7 @@
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBmd0NhUExOOW5ZQmRtbUJyY3hOY2VHendzeF9ZNVhfNHMwMUJncTFrOVR5NVJSZ1lrUE1xNnNaUTRQUEpnMGtXYnQwM095ZW10QW9N?oc=5",
       "source": "ctnews.kr",
       "pubDate": "2026-12-16T09:35:05+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
-    },
-    {
-      "id": "4991e0259d2d67e4",
-      "category": "법령·제도",
-      "title": "리모델링 단지 상가 증축 한도 30%로… 옮긴 자리에 아파트 짓긴 어려워",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQd2RQVElGQjZEUTJTWV85WGxMYkp0ZllTWV9rMGgya1NjOWxwcWxVaU1kMzhjbGpfYWloTVJ3ako4QjdQVW51V1ZQSnVIaWpReEFvaGd4bUdRa29zaG92NnZFUWxzVmw4VnpJdEpaQzI0S2t5U1pwTFphSjJGTkx2dTdqX19Mc3FRVXZQMkRIRVJic0ZWUS1lbtIBrAFBVV95cUxOLXI0RE95MDJydnJYSEoxMGppRW4ydVVDcmg2LUJYZV9kd0RxeWlyUkFWS05uYktZZF9tTjBLME9Rd1M0bkF1SWxxMEJSNHlra19qd3lRSmFtanBFZTVLYk1taDAyMDVaeGlBOUJWWjhIaWhZNnZEY0lZWUI3c3R5OFFqbHV6el9iVmgxTXlLc0tLcEJYY29ET1JHVlJhR2JiNXZHUzd5N29SbDA4?oc=5",
-      "source": "Chosunbiz",
-      "pubDate": "2026-12-16T09:10:00+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "9564f04f3f4ca6e9",
@@ -470,7 +980,7 @@
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA1OU5MYm82NGZvZzJJUlJyUEs2X3JoaldBQzYtVU1hRWVnZHBBS2pJMXUwZFR2TkxMOFJsNGNzVVNqQ0MzaVZpTmZLX2MxWUtOZ1BxcHM2bnAza1lxb0xDeGwyeTM?oc=5",
       "source": "법치뉴스",
       "pubDate": "2026-12-16T09:03:27+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "213def5b34f30a8d",
@@ -480,7 +990,7 @@
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1CR0Rubk1CRHc4OU03aU1QajlYQ0FKNGRmdlVoWFJ4SmZDaTJSaHFBTzNQMnNlT2hkRmFXNlpUYUpKTWtzSkdJb2xJLUJvX1Rvb0x5M3hRYUd0S3JOZk5mdWR0YUdlSEU?oc=5",
       "source": "전북의소리",
       "pubDate": "2026-12-16T06:24:13+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "57d37badb177139c",
@@ -490,7 +1000,7 @@
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBId0JjUS1SSEJqX0doa2dLc2R2QmdwaGNDWjFMamNiQ2xaczNSSkFTaTh6YXowdHF3bnQxaGZRSW1WRUY5cjhlSURVUkJZa0dmaHRGX2xoclNRaUw4b0t6T3JiYUdDUdIBakFVX3lxTFBHVFpMU01Xa3lCV2p6MVNiV1JhMndHLWkwVi0wVlVSekNUX2xSTTZmaml2X2Q0MGJnNUxrVkZ2M3BxSGZYWEU5cjBLTlpoblk0cHJHTUZJNEpXSXAzaG9FRzdjZm5URVYwZmc?oc=5",
       "source": "아파트관리신문",
       "pubDate": "2026-12-16T01:26:16+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "e595e004a4e7ff65",
@@ -500,7 +1010,7 @@
       "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170289",
       "source": "한국아파트신문",
       "pubDate": "2026-12-16T01:13:47+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "dd68a896cce4e61b",
@@ -510,7 +1020,7 @@
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9jVTRLaTlrUjM2R1QtSjVqdHhIWVE4aU13R1Z1MTdhNVA3OEVhdFVpX1ZVVjhoRGxQWWYzMDIzOVZsZjg4WV9aMExOSXRGaHNQY3g5RWdRcmRhTUdsREE?oc=5",
       "source": "YTN",
       "pubDate": "2026-12-15T23:10:00+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "cfcfb6a38ba834cf",
@@ -520,7 +1030,7 @@
       "link": "https://www.aptn.co.kr/news/articleView.html?idxno=113519",
       "source": "아파트관리신문",
       "pubDate": "2026-12-15T23:03:14+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "120c1ea5d83354fd",
@@ -530,7 +1040,7 @@
       "link": "https://www.aptn.co.kr/news/articleView.html?idxno=113511",
       "source": "아파트관리신문",
       "pubDate": "2026-12-15T23:02:58+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "b49e7ed8e907918f",
@@ -540,7 +1050,7 @@
       "link": "https://www.aptn.co.kr/news/articleView.html?idxno=113520",
       "source": "아파트관리신문",
       "pubDate": "2026-12-15T23:02:17+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "713bef2546afa381",
@@ -550,17 +1060,17 @@
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOczd2QjV5RkY2cHRnVW5GNnBiNVVRZVVlbXN2QWh4Mk9lOU1SSjRLUmFzeXp2bGlpeXpqZFFjNE5Da3RmZnh5aUVNMTBEMXZqelZVOXp5SEpkM3UzbjY1ZXdTSEx3ekpMV0s5dEhTWC1qR2c5eDEzUC0zRndwNHg2Tm15Rlp4MTRpYy1tX2J1eVh4VG5nbnVaOU5FMGpGbUxzZ2NpOHNEWHhSVGdDVkdhbnpqYVlJbFEydERpMXBQVWY?oc=5",
       "source": "뉴스통",
       "pubDate": "2026-12-15T22:08:16+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
-      "id": "dc8f7f456da6e298",
-      "category": "법령·제도",
-      "title": "아파트 회의 녹음파일 회장에게 줬다가 기소된 관리소장…대법, 유죄 판결 파기",
+      "id": "50648fd0888018fd",
+      "category": "분쟁·판례",
+      "title": "조망·일조 방해 등 건축 관련 분쟁도 환경분쟁조정委 조정대상에 포함",
       "description": "",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5xczBjZmxfb2VYZWx3amhlV1JyWHdlSXlRS2trSHVyY3h2dUFUbFJHSkdVTkUyc2VXLTlzN0U3MDAwYjlXeWtnOFBWVGlVZkdaOExV?oc=5",
-      "source": "유스연합",
-      "pubDate": "2026-12-15T22:07:41+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93TzlmaFd5NkFib1pCVUhCWmpGaW9jTlBxd1M0Q3c2TmhQSy1tVUJhNHFpOWhNNzhHNGFyT2Y4Zmk2QjE0QTZ5bTZockFMbEdyR2R4M1RjWEV0M0xMbmtEMGltaDR5UmM?oc=5",
+      "source": "아파트관리신문",
+      "pubDate": "2026-12-15T20:51:24+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "ae6f2e9002af7d2f",
@@ -570,7 +1080,7 @@
       "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170288",
       "source": "한국아파트신문",
       "pubDate": "2026-12-15T19:53:12+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "ba3c62d2ca961d00",
@@ -580,7 +1090,7 @@
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zeUdVUzNZUjRtVWJOWnZ1VVFLbEdZZVFyVGJWclVLcEEwY3B4VUVhSjZSeTg1UWJDV0dmdDdLb21DMmtnQ1hOUlZCaWZRU3dTY3VPR0dFZ0MycWhoaFR0c1J2Sm04dw?oc=5",
       "source": "비건뉴스",
       "pubDate": "2026-12-15T19:31:44+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "bf1f84526b847396",
@@ -590,7 +1100,7 @@
       "link": "https://www.aptn.co.kr/news/articleView.html?idxno=113513",
       "source": "아파트관리신문",
       "pubDate": "2026-12-15T18:32:58+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "fb5e5b9905f9a206",
@@ -600,7 +1110,7 @@
       "link": "https://www.aptn.co.kr/news/articleView.html?idxno=113508",
       "source": "아파트관리신문",
       "pubDate": "2026-12-15T18:30:03+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "e8f8c0878f4bdf77",
@@ -610,7 +1120,7 @@
       "link": "https://www.aptn.co.kr/news/articleView.html?idxno=113504",
       "source": "아파트관리신문",
       "pubDate": "2026-12-15T18:29:19+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "f72d476b68779dbd",
@@ -620,7 +1130,7 @@
       "link": "https://www.aptn.co.kr/news/articleView.html?idxno=113506",
       "source": "아파트관리신문",
       "pubDate": "2026-12-15T18:28:58+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "31e350fafbd2b557",
@@ -630,7 +1140,7 @@
       "link": "https://www.aptn.co.kr/news/articleView.html?idxno=113507",
       "source": "아파트관리신문",
       "pubDate": "2026-12-15T18:28:33+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "6e5c9f5df18a030d",
@@ -640,7 +1150,7 @@
       "link": "https://www.aptn.co.kr/news/articleView.html?idxno=113503",
       "source": "아파트관리신문",
       "pubDate": "2026-12-15T18:28:15+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "558df3b14ac633e5",
@@ -650,7 +1160,7 @@
       "link": "https://www.aptn.co.kr/news/articleView.html?idxno=113512",
       "source": "아파트관리신문",
       "pubDate": "2026-12-15T18:27:51+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "26e449233d877762",
@@ -660,7 +1170,7 @@
       "link": "https://www.aptn.co.kr/news/articleView.html?idxno=113500",
       "source": "아파트관리신문",
       "pubDate": "2026-12-15T18:27:33+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "b242b679d8c1bf26",
@@ -670,7 +1180,7 @@
       "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170287",
       "source": "한국아파트신문",
       "pubDate": "2026-12-15T18:21:02+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "839bc61ba32a6e0c",
@@ -680,7 +1190,7 @@
       "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170286",
       "source": "한국아파트신문",
       "pubDate": "2026-12-15T17:44:29+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "a408e4f8d33a5dc2",
@@ -690,7 +1200,7 @@
       "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170285",
       "source": "한국아파트신문",
       "pubDate": "2026-12-15T17:44:05+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "9c74b414f15958d3",
@@ -700,7 +1210,7 @@
       "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170283",
       "source": "한국아파트신문",
       "pubDate": "2026-12-15T17:42:05+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "07d57dd8c6d8a996",
@@ -710,7 +1220,7 @@
       "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170282",
       "source": "한국아파트신문",
       "pubDate": "2026-12-15T17:36:45+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "7b1e115251820166",
@@ -720,7 +1230,7 @@
       "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170280",
       "source": "한국아파트신문",
       "pubDate": "2026-12-15T17:30:10+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "12a858651774d7c1",
@@ -730,7 +1240,7 @@
       "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170279",
       "source": "한국아파트신문",
       "pubDate": "2026-12-15T17:29:05+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "aae86566856418ad",
@@ -740,7 +1250,7 @@
       "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170278",
       "source": "한국아파트신문",
       "pubDate": "2026-12-15T17:24:40+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "e66195caa6c71e79",
@@ -750,7 +1260,7 @@
       "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170277",
       "source": "한국아파트신문",
       "pubDate": "2026-12-15T17:21:20+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "0acbe13c90c40e28",
@@ -760,7 +1270,7 @@
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9jblMxenBaSTNnMUZKRTAtbTE5anNFV2lpbTA3aXdIbnMxZ1k4YnpQWlpOcTNSMjhhTE9ITGdFUTJvLXFSVEUzemtlT3ZMLWpiRjZCcXZEOTBPQ1BuZ215U2prNEZ0S2ZzdjdR?oc=5",
       "source": "익산시민뉴스",
       "pubDate": "2026-12-15T15:50:37+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "4aa6a847993114b8",
@@ -770,7 +1280,7 @@
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5jVFJCQ01IQUc0dzBmWGN1cWpVb3VJbzdodmVLU3RITnNIdGFWWk9pY1JfTnhhYWJTRHpMTHZwWklLbk5PTndMaFNVREdfVHFzY3ZFRV9ObUc4QTBONmV4VXp4TjRJSTVlUGk1Y2tn0gFzQVVfeXFMUEJKOHRuS29IUHd0S085YURKMllpR19wTEM2aXEtOXgzSkV4ZmVCOG5hQkxYd0VsbWV4ODdnY3ljRzctYTA3aWp0N0pTQ0Jwand2b1pkeEw3Y1RlQTF6Z0NubEU1LWJYV0tiTUppNko2dTdNdw?oc=5",
       "source": "한국일보",
       "pubDate": "2026-12-15T15:25:00+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "69b734324547970d",
@@ -780,7 +1290,7 @@
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5WOWFIUUhkemp1YU1NRHNrVzJuUk5odmRlUWhpRnZ0NmJrb0dFeTJuY3luMENIQlpBeVVERGtrZjB1T0ZxY3lEVG5na0VDY2NzcDh4V05xVWIzMzdRWFN4YTgxZkdzRkJOMk04?oc=5",
       "source": "서울아파트신문",
       "pubDate": "2026-12-15T14:28:52+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "cfe219584b3b0d45",
@@ -790,7 +1300,7 @@
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB0TlZoWnBaVG9sR0R6aWs1cVctQ25Td1FFdm5wS1hWWVpPbUQ1U1c5YnRrcXNEZjlzNHhXaXZXYVdQOG52WXRhRXFmMlllbHFGNDdJY05Yb1I4bDFvMlNPYQ?oc=5",
       "source": "메트로신문",
       "pubDate": "2026-12-15T13:55:37+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "40810563d9d20d1d",
@@ -800,7 +1310,7 @@
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94OHlNM3VQRllsb2E2dkwxTjB6M0tjbTFIamZHaHdkMGpNOHNCcHI1U1NybXJtT2NzWllCb1FCdUFqcmhNak5HaXhEVWYzZUpGc1M3eTBDWFFkMTdMMUdIcjBHbEJDVUnSAWtBVV95cUxQNGxoVnZwWVZRejNsSFBHYzVYRVdsRjJhNkpYNE5ISHhKalYxcUNFbGtXbGVoT2RvN3JOTjlxSDJQeXNzb0JsQ3E5ZDZSdWNOVzBXbmxmM01kQ1kzcm9YZWYyYzZUSXlmYVZLMA?oc=5",
       "source": "아파트관리신문",
       "pubDate": "2026-12-15T13:53:12+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "0f0b8e35f0c49e86",
@@ -810,7 +1320,7 @@
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAwUXNMYTBlYmpYTVA3MFpxNU1SYnEyeDUtNWJ5ZXdYSTJ1d2l2SDE5cE5nQnNiWnJvLVExQlFLZkxpNGh2LXU1X0xFX00xdEMzcmUzV2EtSjFVZEF6YktjaUI5MEhxLUh0cXNr?oc=5",
       "source": "현대경제",
       "pubDate": "2026-12-15T13:21:07+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "43bec23beb75d27f",
@@ -820,7 +1330,7 @@
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAtZURpVEUycl92TVRtVDdTWUVLaWJTOVBiR21mN1Fmci1XaGttUzZJN3Vidm56MTNEY09SUmZ0QlItNC1PNXhtOFpvUVNGMmNqUkg4bjl6TkJsM3NUZHZtaEMxaGtTLUMtMUE?oc=5",
       "source": "아유경제",
       "pubDate": "2026-12-15T12:23:10+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "ebe03a14a22890a0",
@@ -830,17 +1340,17 @@
       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1zcHZyQkwtU0xObVZqVXE2RkgzMzlOak1EdFhVQ1R3cHdkdjh6TXRESTFibW5xc3ZLclVUdlJQQmNGUmtfR0VhNnlKTQ?oc=5",
       "source": "아이뉴스24",
       "pubDate": "2026-12-15T11:44:55+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
-      "id": "3059b6e583a5daa2",
+      "id": "6f9c97501034cafb",
       "category": "법령·제도",
       "title": "천안동남소방서, 공동주택 세대점검 안내… 과태료 부과 유예기간 연장",
       "description": "",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lOUd2YnpEZms5TkdnMjF5R0p2MFJYclBTVFV5N0xza3BiS01zTmJTQUt4bWtHSV90bkF0UDExbVE2QzhJYXc5RFFPcmxaaFFHemVKMXBWTkl5SVFQR0prOUFZSG1CUjEyMUdkNA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5COTVFZmJ3OFptRkRQMXdYTUZTTlFPSWlxUms2TnI5Y1BDSnhXMmI3c01tMzYzYml4LTJXNUdlOVFKaFZadVR5VmtVaUF2VEcweWs5S0VXTGNIRlgtZEJ4Q05rdTg?oc=5",
       "source": "중도일보",
       "pubDate": "2026-12-15T11:00:32+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "2045e3be5dba9e55",
@@ -850,7 +1360,7 @@
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTbHlJSnNGQUYtQmJFWDI3MHlXS05RLVdiSG10a2ZNcWVzcWFzRkpZWlRSdDlwM3RRemZMV2FYTXE3ZU91NzZlUmMtQ0huOXliV1l6NEhhdzN4RHROQi0tRdIBeEFVX3lxTFB6ek9ibmxTQk9WZlRFZGpUck5BUjQ3RHh6YU5IeS1YTG1LREJ6QWlGZXNqUWJwZzZwRUJTVWdmc3dzNHFuSFVjYUo1cHZ0X3JkQTdrQlVGTkI1WHR4Y1p0TzQ5bVY1bUtqZW9nSWl3aUlfeW9IeVZNSw?oc=5",
       "source": "뉴시스",
       "pubDate": "2026-12-15T10:00:00+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "a688a6977e81f2a6",
@@ -860,7 +1370,7 @@
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0SWh6bExqcnZvRENuQmZSVmMzMG9qWVJSMGJaTmNhY1o1ODJGM0l6cWJBUURpMkFyeDRSbW5HLU5Ld0xMTWhKekZKVGxsYm10bEpWb1hJSUJBMGPSAWBBVV95cUxOOTZlQ2JySmI4VFNNSVkxZkR5WVFVS2RaVVlnX1pocEhzVkZGN09SSGhqanhoX0VoZEVnNFpFMTFzS3UtaGZBYlR5clZSaVN4MkVwR0tveFp3VnlVRE12RjA?oc=5",
       "source": "연합뉴스",
       "pubDate": "2026-12-15T09:57:04+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "3e821bd873f127e4",
@@ -870,17 +1380,17 @@
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9XNUFpcFROeXMycDZFSUtweXFoMUE0bHA2VG5qSGFDV29reXE3aUdmZ0tVM1d2ZTd4QmZ1ZlhrWEdvVVhaRklBTF9XODJ4akpQd21B?oc=5",
       "source": "유스연합",
       "pubDate": "2026-12-15T07:57:13+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "a1ba1931690230b3",
-      "category": "법령·제도",
+      "category": "분쟁·판례",
       "title": "공동주택 관리규약준칙에 ‘생활환경 관리원’ 업무 담아",
       "description": "",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBXa3VWd3RfTDU3LTBlTjdkSG5Wb0xyTHVoLVpsSEpXTGdNVllTcGZLNjQzeVdTTkZwVkZhelZHNkxFbUloMUtXTEoyZXdlQVcyejlVMU9RSVR4TmQ5eUtTbVJOR2dRUFnSAWtBVV95cUxPY1A2ZHNjVWUybjdUYk04ZFpJOTB5S2J5RDR1a0lIZWdZcVNOZ0xQS1BUT3VONUdFLXJBWVN2ZlVWZ3g1YjBySGg3bE5DZXpxY1BUZV9kRlcwOEFZejZBWHhXZTBKdHJiN2hrZw?oc=5",
       "source": "아파트관리신문",
-      "pubDate": "2026-12-15T03:10:27+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "pubDate": "2026-12-15T03:10:28+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "7a521a2e18ae8f51",
@@ -890,7 +1400,7 @@
       "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170276",
       "source": "한국아파트신문",
       "pubDate": "2026-12-15T02:20:05+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "2c47fcee28e5b719",
@@ -900,7 +1410,7 @@
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8yVk1Lek9ZWGZSMFV0TGxZRUlnVTJURklJWF9wdHdVSVZUQnVURkdGTGprczcxWFd1U3phSHBfNjJGTmJKekphY2xiMFY4N0RFNmZYczVVNi1rTlA3SmtFVXNSdEdMTFHSAWtBVV95cUxPTmpILXBhWXNERkgwYUFsb2lNS2dXb1EtR2JDZVRYMTFnVUE1cHFJMTR1V2VQTTFTWlBqRWkzVl9QUlB1a0FQOUI1N3RSa3hUVjAzZDBXVXlUWE5MOHRRVm1Yc1VrMmhOY0tWWQ?oc=5",
       "source": "아파트관리신문",
       "pubDate": "2026-12-15T01:55:30+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "5e7bd607170ccebc",
@@ -910,7 +1420,7 @@
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0zb3E3aGV1MFlUTC1tcFBXenowa2w5S1B1TmVpanNVMFJKbW1SMl9XTkhYQmdLbm53eXRSa0dXTEFxSEdpUEJyUjAxZ2lDZw?oc=5",
       "source": "화성인터넷신문",
       "pubDate": "2026-12-15T01:29:08+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "ad45b923aead6ce7",
@@ -920,7 +1430,7 @@
       "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170275",
       "source": "한국아파트신문",
       "pubDate": "2026-12-15T01:00:00+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "7a0f370b55eb31a7",
@@ -930,7 +1440,7 @@
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvVDViRlRsTlNfYUI0RGMwZzhJcWg1Q1lJa1VueU5DOUd2azA3MVFhNVhmWDJHUklhQmJzSmdJOHd0Y29pOVZqZ2FBVURHS3BzYmw5cWJnNXZMQ3RmU010dC12ZS1MWlHSAWtBVV95cUxQMW1sWjVLUmZmN295LXFVaUdBUW5XYWNMQzBXdUdLRGVld2J5QXpobU1yZlUtUFRmUm1RTkN6V3pENDVGSjNMdzJQSUdaRFYxVTBSNktIZTFibTAxN0ZWVjdpbGxTOGNJeGNKcw?oc=5",
       "source": "아파트관리신문",
       "pubDate": "2026-12-15T00:21:26+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "9af384b9daebb460",
@@ -940,7 +1450,7 @@
       "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9zQkpSWHNaMkYwYzMwM0VsUlBzN0NtR0N0VVRYb1QxbjRnV2NWRUpjd2dPY1IzbERKZVd2ejVobVdiVjNxdFV4R0JB?oc=5",
       "source": "브런치",
       "pubDate": "2026-12-15T00:07:06+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "953ced11c52d8298",
@@ -950,7 +1460,7 @@
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Tc2FFYUNjZmcwdEFXamo0aTVIcnBVSmxoWmItNE85MG9KWURoNGluUE05ODZfOUdfSTZmaFBlZjhWbTU0VmM0VmxXMXJmNmtwSmFrWDJUSkdWQm5sWWVsZWFqa1hLRVnSAWtBVV95cUxQeU1jVFF3ZWIyNEppeDZqSEh0WkdvY1F2NFU5OS1GMjBRY1BMS3BEV0Q0YjR6UmJTazdLRktOdHNzRGM5cnJtWlNYbFlxN1JYQ2tldmtzaHVhNlFiUWEySnpuSXc0N2pKLXNYVQ?oc=5",
       "source": "아파트관리신문",
       "pubDate": "2026-12-14T23:27:10+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "d363632ee6dc44d8",
@@ -960,17 +1470,17 @@
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zV0M0bjNFNndsVi02LS1GQ3JoQjA5cFNZd2FwdC1RUUlOQU85bDdFY2hUN2FLMGJoNzZ0RjlUbjRWY29pdm9qdVZxckozZ3FsbTlmaUQyZ1I3ZzFXdDU1MHJtSjVJYzjSAWtBVV95cUxQMS03Vldkb283V28xbFFzYVFGTEVBRXdDNXYta2pxRW9zS09RUnYyUjZqMDVFLUJxZGk3NkU5cW1PT0ZPZ3MxdS1JUHZ1RThJOXVONHREWDFQLXRfWGFTbTVRSmZ6V3RXZjhlWQ?oc=5",
       "source": "아파트관리신문",
       "pubDate": "2026-12-14T21:40:02+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
-      "id": "3141d263375fe466",
-      "category": "시설·안전·노무",
+      "id": "178b3fd90a71fd20",
+      "category": "법령·제도",
       "title": "아파트 세대 소방점검 과태료 2027년 11월까지 유예…소화기·감지기 직접 점검",
       "description": "",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBJUjBVRFc0QWFYUnBvWGk4a1RUMTNZakpJLWg2ZkJpdWJJdnZyclFKVlFQczQ4YUlhVlpteUpyVEdLS05xZ1M1TWpMUzg0eDctbmlv?oc=5",
-      "source": "패트론타임스",
-      "pubDate": "2026-12-14T20:20:05+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1FUTFOQ3QwVHF3ckZXRWVhRnFmS1JBSHJNZkdMT1p2cTE5aWsyeGpEZkhicTFVT1o4dmlueUVGNlp3Qnh1?oc=5",
+      "source": "한국공공정책신문",
+      "pubDate": "2026-12-14T20:25:54+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "d90cdef9c539faa2",
@@ -980,7 +1490,7 @@
       "link": "https://www.aptn.co.kr/news/articleView.html?idxno=113497",
       "source": "아파트관리신문",
       "pubDate": "2026-12-14T19:42:21+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "380ecc8ea9cda651",
@@ -990,7 +1500,7 @@
       "link": "https://www.aptn.co.kr/news/articleView.html?idxno=113499",
       "source": "아파트관리신문",
       "pubDate": "2026-12-14T19:41:52+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "c5833c36fdc8de1a",
@@ -1000,7 +1510,7 @@
       "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBEbUwyWDNBa0NVWGpuU2s2R21UWWUwYWhmbXVqa2NxWGp6OUU1ejB3RGs2eENhUFo5WlFsWWlJdG1MM1lfM21OOQ?oc=5",
       "source": "뉴스뷰",
       "pubDate": "2026-12-14T19:25:00+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "20509d712d0bb906",
@@ -1010,7 +1520,7 @@
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE82QTF3YXRCdVctUWVKVUNnN3J4cGtwamxrSjBtZjZwVU1kM25hdHU0TlVpeHZJMzU0MENpV0ZIdmxqNGRVUk1SVE1kNlNQNllKSE9IWTZ3Y3hKakxxZ1RNalZSZms?oc=5",
       "source": "양평백운신문",
       "pubDate": "2026-12-14T19:01:52+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "486d5835061559c3",
@@ -1020,7 +1530,7 @@
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1KSlhfNWpEQWdxenFvamMxT1RQOFlHbnl2WUU4dm92ZG9sWnBSQzluRml3bVV1TDNsRzFWNjZkYmNVT2pjMmZyR1FLa1VjcWJ5S1gzNG9n?oc=5",
       "source": "뉴스21 통신",
       "pubDate": "2026-12-14T18:17:47+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "b0735d022c46fe49",
@@ -1030,7 +1540,7 @@
       "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170272",
       "source": "한국아파트신문",
       "pubDate": "2026-12-14T17:51:55+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "aa080f51a4af2ca4",
@@ -1040,7 +1550,7 @@
       "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170271",
       "source": "한국아파트신문",
       "pubDate": "2026-12-14T17:50:57+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "7efbc133bdf1a6ed",
@@ -1050,7 +1560,7 @@
       "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170270",
       "source": "한국아파트신문",
       "pubDate": "2026-12-14T17:49:48+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "591a0f7c0d49b1a7",
@@ -1060,7 +1570,7 @@
       "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170268",
       "source": "한국아파트신문",
       "pubDate": "2026-12-14T17:47:05+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "b6efad990d65be5d",
@@ -1070,7 +1580,7 @@
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB5TmFlbEticDZlb01pem5LTDN5UTNMMzc4UTh5UVFISldBcjBWOXBhcEozQ2trbTJ3czltNjhMS2lLOW9JcF9CdDA4VlNZVlhxbXpUempKeHlEa0hHOWNRdHN2RDhVT05KX3IydnVTQzdTbkE?oc=5",
       "source": "한국경제TV",
       "pubDate": "2026-12-14T17:47:00+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "b01f26e867e82452",
@@ -1080,7 +1590,7 @@
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xeTNWeWQ1QzVSeEY4V0d0ZFZoMFcySkxmLWwtelV4cmhJelk3c1NwR1VBXzNiSDhkUjRBTXJSYU16TGNxeGgweVlkQ3pvX1NWTDBReEppVVVFU2duc0dMZmZNLUhjWnhWVEpiT3pn?oc=5",
       "source": "위클리서울",
       "pubDate": "2026-12-14T17:45:35+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "8d01b36bad03699f",
@@ -1090,7 +1600,17 @@
       "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170267",
       "source": "한국아파트신문",
       "pubDate": "2026-12-14T17:44:58+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "0f2838d35f931589",
+      "category": "시설·안전·노무",
+      "title": "로봇이 승강기 타고 문앞 배달…한진·GS건설 '무인 배송' 동맹",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1SbEUwb3BCNUlZZlhfa3BWZ2IzcEtVbWRUajhoTVJucGFrZHhYTnF1R2RsT2IyWDlka2FWR0MyUUdPVjc0YUlKLUN0R2E4blowLXJ3MWZiRmQyUQ?oc=5",
+      "source": "한국경제",
+      "pubDate": "2026-12-14T17:41:24+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "e6a09b3a24f10386",
@@ -1100,7 +1620,7 @@
       "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170263",
       "source": "한국아파트신문",
       "pubDate": "2026-12-14T17:38:00+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "792e3333fe43ca22",
@@ -1110,7 +1630,7 @@
       "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170265",
       "source": "한국아파트신문",
       "pubDate": "2026-12-14T17:37:24+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "91c64e6e76fe8017",
@@ -1120,7 +1640,7 @@
       "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170266",
       "source": "한국아파트신문",
       "pubDate": "2026-12-14T17:36:00+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "ed0a7af31aa3fb12",
@@ -1130,7 +1650,7 @@
       "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170264",
       "source": "한국아파트신문",
       "pubDate": "2026-12-14T17:30:00+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "dfdfa7dc309e71c1",
@@ -1140,7 +1660,17 @@
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9WWnJ3U2Z0RUl3SEVqMUJWbERuX2dqcUNieEdDUXdjQjB3cGdMenRoa3Rmb3R3TVZXSUVzTnRvOWVnUm5ReDNJeUlXMEFZVVNtMnNOdDhqVVZEbTZfZThjejAzOG5qbTIz?oc=5",
       "source": "목포타임즈",
       "pubDate": "2026-12-14T17:12:43+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "e81aa4ebd187e178",
+      "category": "법령·제도",
+      "title": "미추홀소방서, 공동주택 세대점검 과태료 부과 유예 1년 연장 안내:FPN Daily",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWXFRQWtLdUdYMGhrUEo0dVVIN0lXMHlrYWFLZ1pKclRGazUtWUFhdGpxb2lfNlB6WG53a282V2JoZC1rSXlpYnJyaktIVXFpZ3c4MmpLb05jRVdKUUxWNlo5ZUxCQ1ZIc2tBMVpIRTRIUl9MY3lDRDduQjFoME9jaE1WWmVzYWctUWoyVWhsVFhpajNCQ3YxalkwX2J1NEh0RE91M0taeThkWEtKcVV6czRISndkdnFjYlU1RUZiVG44LWpYdnNNUloxbFI?oc=5",
+      "source": "FPN-소방방재신문",
+      "pubDate": "2026-12-14T17:00:00+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "aec9546e9e930904",
@@ -1150,7 +1680,7 @@
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE11cXlhX0VSQnhUcXEyd09LaUlGNFEzT3dhd2Y2YkMzdmhsSVNRVzhUWXBza1VKbXh4SHpYU2xIeUNCQWhFc0d1cHZkNzU1Wm5idHA0NGk5dTRvdjl1TXhYck9SOWlDYlAyb1gzWEZBd1A?oc=5",
       "source": "매일노동뉴스",
       "pubDate": "2026-12-14T17:00:00+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "10ebebd0aca0d697",
@@ -1160,7 +1690,7 @@
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ubjRTSGdmckNkQWpxVE9mcGY5NW1NMFVWR2x3c0J6alVlWFV6UTVyanNsNEdiZm1jVzFtZF9CMTU3bmFGSmZlWFNMRGtUZ2tTYmRSczFTMDg3aU9zcC04TnJRckdNS2ZScDc3RF91SDY?oc=5",
       "source": "코리아리포트",
       "pubDate": "2026-12-14T16:54:00+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "ec00725062dd8b1c",
@@ -1170,7 +1700,7 @@
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9WazdrNkg3WmVfOVJZd0VVZTBfa3hCc2NuSUhfN2pMLWRxRV9jeEw4WmNuLUVjTzlVSWZGN2lyMmlHUlE5eVZWdWFDUDJoRllJbUEtZk1QWHNTWE80dUoyWUNtempPREtZRXc?oc=5",
       "source": "경기도민일보 미디어",
       "pubDate": "2026-12-14T16:16:19+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "85d778eaa7264bce",
@@ -1180,7 +1710,27 @@
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA1UlZVSmxEaDhHbk5wdGxxTGRnRDV1UTB2Si1JcWNHZTdUV2locW95QzR1dmhhbUsyMll3ekdWTWZJNHZ3d0F6RWtiV0NzOWNxdjNHdTR5am1pbWJrOW9RQlRQazNqaG90dmhSdExseDhBWi1kNWFlMVhn?oc=5",
       "source": "www.koreajournal.co.kr",
       "pubDate": "2026-12-14T15:29:00+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "db13477d08bc94e0",
+      "category": "법령·제도",
+      "title": "울산 동구, 올해 공동주택 41곳에 유지·보수 등 지원사업 마무리",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE82NnNsS3NBb21fdVVxUjdYY3NmdVBCbThNYUR6WGE4T0drNzBKWEh3dFVLTlRGNEU4Q1pqZWZhVFEtRlJmN0NIWkMtME9qS2FCTlhRdTBKQ1c?oc=5",
+      "source": "국민일보",
+      "pubDate": "2026-12-14T15:12:50+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "17a74c5caee4b345",
+      "category": "법령·제도",
+      "title": "동구, 2027년 공동주택 지원에 3억원 투입…안전시설 우선",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5NY2xWR0QxeVlZTmx1dzhVdlowbko4ZjRuSW83aWdCTmwxSUxPRVg2V3M2LVJlSk1jdUJURzhORkdSRWN3Unpldw?oc=5",
+      "source": "미디어이슈",
+      "pubDate": "2026-12-14T15:03:00+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "32aa47d6e516af93",
@@ -1190,7 +1740,7 @@
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QN0lFSVo5ZFo5c2FEV3Q0U3c3TTY5QW10MV82c2Z1WUhoUkNzbVRqVkpfTUxEV0d4WE1oVXJab05KWXhvNDJvMUtwWTEzcFIwYUR6MnVadUY3ekVtMEFLNDZ2V2VzVW_SAWtBVV95cUxPOG92WEw0S1VTR09hdUJyOUMtbUFDUkg3Qnp6VjdpQmNBQVNTNl80bFdsSmg1aWZ1SmM3YzJXamhqYi1wUHVwOXpTVGJHX1ZXSlljaTZBd01GbldldlhiUDVFdUZfaGRybmlwdw?oc=5",
       "source": "아파트관리신문",
       "pubDate": "2026-12-14T14:58:48+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "ae7da17f9c84457a",
@@ -1200,7 +1750,7 @@
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoQWZXRjZiZFZrWDNDQWhrSklhNjBRRFVNWHZVSDZUTVhCOHFyMDdMRi1nTklsM25mRW1zalF1cjZ4VlhRbXVERjdybERqcXNzc3JRTThMNHFTdlNoNU5JZlhVcmdsXzBROEp4U3RB?oc=5",
       "source": "울산종합일보",
       "pubDate": "2026-12-14T13:17:39+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "f3bedf0e9e0d2995",
@@ -1210,7 +1760,7 @@
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBoVExJaFprald6S3pJcGwzRVg2OUNlZGpuQ1l4MGZVMFdKNmxiMDlLNWN2d2RhZFZJWm9BeWRRaE1YUjR1UnhKbXZoc2x3OWg3UE1PYzlIV25kOFFWYzNKRTF4bjdsdm_SAWtBVV95cUxOd1JjOXNZeWk1VmZKZTlNT2hoOW1QNU5lUXFfclhSN0w3Wk5JM0pmODIwaFNSMjhqbzlhZFNFV2pZVmVrRTlyUC16Uzl3Mjc2MmUzNDRfeHFQampCd3JpRERyN3FlN0MtdnI4WQ?oc=5",
       "source": "아파트관리신문",
       "pubDate": "2026-12-14T12:49:28+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "87e792602ad4f18d",
@@ -1220,7 +1770,7 @@
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1KMDcxN1I0VXBJM01tR0pPajlBZ1hqSHNMSWUxM0dPcmliWU81dHRIMUZscmZnNzJseUNBT0V5Qmkyb0JSSXNja29reXJOWWRvbGwyNkdmcDloVVpaS1A3dWZ3RjBTZ9IBakFVX3lxTE1wX0xVcnA2Z2ZNUDFwLUI5R1FuRC1NdjlfVXIwLTRJclFSTlBTSDlVUDA2YXhFeWxFVTJ3V2N3UEF3OU9ZR2J4d01wMkhHc0lubnYyMTJpV0l6Z21jYVVDWlc5T1FCdHpuT3c?oc=5",
       "source": "아파트관리신문",
       "pubDate": "2026-12-14T12:09:38+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "828ad6ee5af4f145",
@@ -1230,7 +1780,7 @@
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9NU0tCWTltcDF0VG5PS2hHMkdaeFBQS2dVYy1NT0x3TUgxY1QxSVkwdHVTZUF5dWpSZm9wR1ExYW04aGVsZWk0X2hMbFNTZ01lcXUxSDIxTXV3ckl4dzluXy1yank4RDVwQlNB?oc=5",
       "source": "대로미디어",
       "pubDate": "2026-12-14T11:32:52+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "92336b15d5653030",
@@ -1240,17 +1790,17 @@
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XZEdMWlBwdkRzWmJibG90TS1PSmZkNU0taUVPUURNUWxpUXI1Yzk5WGFnY1ZjbWowYnZHQ0xNSnpmU05HT0lqa1EwNE1saVMwdjhsZTVia2ZSVDBWLTVlTmowOTNWcTVraGcxZNIBcEFVX3lxTFBaZVotc3c2eWo0QnEyS3pTQ0xBOFctYk1wTU5xRDBhWWwwTHd2YzFCV2tqOHJnRTVoLU95WW5vVUxtVGE3cnlWMzlEVzdiNUpOZ19Ea2VvOU1kT2x2OHg5aTBBQ0cwZkFTSkRSVkYtOEw?oc=5",
       "source": "남도일보",
       "pubDate": "2026-12-14T11:11:00+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
-      "id": "2c03d1a488c67cdb",
-      "category": "법령·제도",
-      "title": "전남광주통합특별시소방본부, 아파트 소방점검 과태료 유예 1년 연장 - thepowernews.co.kr",
+      "id": "4a711491d450da29",
+      "category": "시설·안전·노무",
+      "title": "광산구 쌍암동 일대 새벽 정전…승강기 갇힌 2명 구조",
       "description": "",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1zdVpYc2Z2d0dkdU05d0NrWnBfV1lxZnRvam1jbmVNTHFFUFplcFoxYUpNM29wR0Zzb2tseGE3aklORnhscVUxdXBtMTRRMEJtbktNMFBUM1FKRzFjQldJQUsyRXloY2JLLWpfeTUwZWZXZjFIdF9VQzNPZXRkQQ?oc=5",
-      "source": "thepowernews.co.kr",
-      "pubDate": "2026-12-14T10:22:13+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5mWkdUdW5sUXpRcXEyTjVRZ0ZKQ1Q3cFZhSDZBdnhQU2tvalhHZTRYRHEzZjJaQTQ3X09kaUFhSThuMzBzaXNvWU9lNDltUDN5MXg2NEV4a0tuaVBiM2o1ZXNETzhadnlLYVdZbWpvOA?oc=5",
+      "source": "전남일보|진일보",
+      "pubDate": "2026-12-14T08:52:02+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "18525df929625a4b",
@@ -1260,7 +1810,7 @@
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE80SWNKTFV1Y3lVN3FZXy1oeGloWklIVHctbzVQckxXcUZReVc0OVIxNngySC1NS2hkZXgyM05Sczd4aU4tZ0lHV0dwcEloRmxkRDJ2dE9VRHVxSmdaX3JlNThPRTVfanRwZ1lmOXY3dw?oc=5",
       "source": "이코노뉴스",
       "pubDate": "2026-12-14T08:10:00+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "cf5b8df72fb17ee4",
@@ -1270,7 +1820,7 @@
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LNkk2anExeEc4U3FwcUh1djRBajZiV2tnRDZzZjd3Q0gtc0RxQzNseV9VQldfdjI3YlM3Z3p6aThLeEl6UHVjd05Rd2xvaGd3S0JlZ21LVWVOcno1T216Uw?oc=5",
       "source": "아시아경제",
       "pubDate": "2026-12-14T08:01:23+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "a9a9b4a97738d08c",
@@ -1280,7 +1830,7 @@
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSNnA2MVFrWnNIcmN6VkkwVjhZaEVBcUZJcWdKa2RGS2VYdkZySlVFcHVTS3pMWmJVRlhfT0VPV09rMjFfVHU2MUd3ZWlPY3M1MTluN3NFZW1POXVhVWZpbVp0Rko4YlUtSzZFWA?oc=5",
       "source": "경기타임스 e",
       "pubDate": "2026-12-14T07:58:29+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "67c66c3a23db0d48",
@@ -1290,7 +1840,17 @@
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5IN3E2TGpVR3pMMGNnOUNVVHlMRVlHNUxEYS0xV2U0MHU1SUJ1TlY1b1F1VFRyREU1QTZuaG0zTk5kSTVGYjNwZE9SeHRBUWVDRGljUW00aDdiQk92aVFFZkxNWjE2Z9IBakFVX3lxTFBMdmFESHRQSTN0NHlkMjRrdkFOR0lDOFlTOXl2ZTVzYTRMdjBKd1dwT3hTbWdaVzVFUnh3VmR0amlEVUZBU3RMaDFTVDJLUklibTdNNldwcVhmTTR6X0ZWb2puaWstVDJ4bmc?oc=5",
       "source": "아파트관리신문",
       "pubDate": "2026-12-14T04:52:32+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "e118ebd12aad6ec6",
+      "category": "분쟁·판례",
+      "title": "“관리규약 따라 입주자대표회의서 의결했다면 단지 내 알뜰시장 개설 주택법 위반 아니다”",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43Y2xZVGNDSUhIa1JZU1NOUTNuM0ctOGZKMUhJS3JJTlpoTFRpdU5BckhUY3NmbmNNcFRkaFpfRThBMlBWbWNscmFXRHlwNFRuMENSOUYtUG5UNGkzckVSajl0WmFhZE3SAWtBVV95cUxOejB6VjYzWmFjaTUzNjdKak80MkJoM1NmMU1MTFRLaU54NEpRUFpTQzB5OVdsTlhZZS1xdnEtbHRhaWJraThqZnNDVUc3cmFQUEFpZTREbWZzcWlVa1pMTXpiV1pGNGZiUWxvUQ?oc=5",
+      "source": "아파트관리신문",
+      "pubDate": "2026-12-14T02:49:46+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "cd956696ad61daed",
@@ -1300,7 +1860,7 @@
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA3azlyeVgtdUwwTlQ5ek04NXVzT1N4X2pNTkJUWlc1MzRXU1ZrWjVMaGZ3RlprQ1lOTlBuYmVONnBVeTJrR2xnam9UX1pFVGRfYU1XcGtoeGVKeUZzN3JYUHZUXzB4YVHSAWtBVV95cUxNeE5nOThfbnpMbndGbDk3NjJhUUp0Y2VsRmcyYmdoQzZGTENseGdMV3c3X3RuRGVoVnFNZnlZaUlhN19oOVpDVUdnczFocGo0M2x5eE41M1A5RDExd05LOHdjeVVmUzdFZG9tQQ?oc=5",
       "source": "아파트관리신문",
       "pubDate": "2026-12-14T02:21:23+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "a4b54a0d6d14a75c",
@@ -1310,7 +1870,7 @@
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93TEtENEZTTVNlUW1xYmZuYnh4YWh1SmVpQkNPWmFHaFFSN2lHeDBCMjZhWThlOG1pUllqZGVaS1d1ZTBkZi1vZHlkLWFEeG14eC1IS3ZDdVV5QkxncW81b3Ytb2tXYWfSAWtBVV95cUxQamN4NnRQV18xc2l2bTVTVUFxYURSLU9CemtiTzdNRzQ4dlpDQUVPU3djdXo0ZDVyeWdtbzdidFUzRElrdEgtVXp1VFM2aUJodWtSN2lXYzBEM3docDlocmJGakdsY0pTRzl4WQ?oc=5",
       "source": "아파트관리신문",
       "pubDate": "2026-12-14T02:09:21+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "c6882423906121b4",
@@ -1320,7 +1880,7 @@
       "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170259",
       "source": "한국아파트신문",
       "pubDate": "2026-12-14T01:00:00+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "204c260a536f7eeb",
@@ -1330,7 +1890,7 @@
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2RkVCQUZndDRBbmpyYmN2b3JCT0s5M3hOZDJObWhhSmp6anV4YWEtVkdaU2NmYnZaalgxd25FWS1idURKTHY5dEVJeHlXdWh3aW5CVXduQS1oOEpIc3Q0SE1jY0pYNnNWMU040gFrQVVfeXFMUHZGRUJBRmd0NEFuanJiY3ZvckJPSzkzeE5kMk5taGFKanpqdXhhYS1WR1pTY2ZidlpqWDF3bkVZLWJ1REpMdjl0RUl4eVd1aHdpbkJVd25BLWg4SkhzdDRITWNjSlg2c1YxTTg?oc=5",
       "source": "한국원자력신문",
       "pubDate": "2026-12-13T22:54:38+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "9bbd1d6952c702b3",
@@ -1340,7 +1900,7 @@
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRUhndFlQc0dGRE1ZVjZtVHNJdHg3VmhFQlJQR1hmdFZZSVVFZXBWeE9SSHA0Z1lSWTU0SWZBQ2ZVYUx0Z2xoeFgzaXBscTljazhTX3dmR0N1NmJvdGM5VmdHc0plTUhhOTdfMmxBb1RXTWhnTDl2Rlh2MXowcmRUaDJydHBqcTVSeW1pTHpBNDRUZHR5QXE3NEM4d0Y0dHJhQWJINTB0d3R0Ym02ZkVNcWkwU2MwWndROXhPbFBtM1BFekQ3QU1pU3l4Mmo?oc=5",
       "source": "FPN-소방방재신문",
       "pubDate": "2026-12-13T21:56:56+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "634fb6c540823aeb",
@@ -1350,7 +1910,7 @@
       "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170261",
       "source": "한국아파트신문",
       "pubDate": "2026-12-13T17:38:45+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "e4e062c0694546ee",
@@ -1360,7 +1920,27 @@
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5NYnR2NUp2S0RJVC14MXhZaHNIVGJtZVFCeXI1ZEJKbkgyT3pmdnEwMEUyWVNzdkN2TXlQSDFzYnliLU4yRC1qOUpWSU1aQWV6Q21OWVpQY2tvS0hIanVjZ3p2MTJ2UdIBakFVX3lxTE1nWmI5UTZQTkgwaDBkWlEzRG1vWUVGSWFJSnc4djF3S1lxcFpaODZEMnBldEVuSHVXVDhVaW55N1lMUzdIMllHVXNBUERmWnluOVpXaTFTNGNOaE9mVUlJakNuWm9rZmFEUWc?oc=5",
       "source": "아파트관리신문",
       "pubDate": "2026-12-13T17:22:34+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "59e905adea028042",
+      "category": "관리·회계",
+      "title": "아파트 입주민들 소통의 장 ‘커뮤니티센터’ 준공",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBRY290aTlQTFVBYXRLTk5CZWtKTHFhWXRwRXJ3LUFHdnk1V0RnNERRR1p3a2pyRUFubmNjbjlUSjlja3JBbUxTZ1d6aktjb2JZUnYxdVc4WUhSTkhBOHF2OXZTODIxNWPSAWtBVV95cUxQRUZ4TW5Felp5N1FpcmpNYURrVXlQalRNMC1NdVQ1eENLMmNWU1hZRU5oT2s0MVRlQjJPem5GS2lBX2NldmFlS1VWZUg5MzM0RTdmZmQ5ZGFTbUtrT2Q1bDdkeXMzcWdDbDJpUQ?oc=5",
+      "source": "아파트관리신문",
+      "pubDate": "2026-12-13T16:21:21+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
+    },
+    {
+      "id": "a4dc6d8db48567ee",
+      "category": "분쟁·판례",
+      "title": "관리직원 불친절 등 이유로 관리업무 방해한 아파트 입주민에 ‘벌금형’ 선고",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03QVJEYVVNa1JIcUVWY0twSlF4bTVlaEJZRVdfVjdDenNoNG9fU0RkdWVuaXdHT19MSWhZejlYb09qbUdjdzJtSUhBNGlsMTYxTDkxellnQ19KbkI2WnhXN1lLSURGU2PSAWtBVV95cUxPaGxuU29Wa3NGaDB0QzhYTWN1X2FKUFpWVGtjcE1jZXNIRlJjcWhaWmRGVWF4SkZPcFI3RTZWd2F1SXk3NDh5TjJnSEZ1aWNncW1seXJHWVNyWXR0d2JDYUVEenZ5OUF3eVQ4WQ?oc=5",
+      "source": "아파트관리신문",
+      "pubDate": "2026-12-13T13:37:38+09:00",
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "7530228335f74c8a",
@@ -1370,7 +1950,7 @@
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1EV2VzU1hmckVSSUZDLW5BSkdZelRQV2ZHQVA4cmtIUTVjODRYMG83dE03TWNiMlk4TWFRd1IxRllWWEF1MHRiMWk1eENEVkRSUTRfTmxnTVZKbzJoWlhnTlgtNXIxdzjSAWtBVV95cUxNNEdoNkpUV1RjT3A1VHRxNFJmSS12a1pUVThjckdFSHVTa0ZuQ1NZbWR1aXR2bjNUeVZvXzRGR1Q3UEhRNTRQREJfU1g4ZHB0U0NrdmJ0dHJxcE9qS2NBT2g2RndOSl9Rbjltdw?oc=5",
       "source": "아파트관리신문",
       "pubDate": "2026-12-13T13:23:54+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "8b5ea53daff8770d",
@@ -1380,7 +1960,7 @@
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5odFphcWtHd015UnEyUWlPbE1Zbmh2aVRXczhFOXBDOE9iZ29kXzZDaUJuV2w4dUkydGEzbHZHd0dUY2lkemZhemFHcnVFNE9mOG5tUmdNUUJ6U3lvbzdMOXE0Z1JlY0tDVXI0?oc=5",
       "source": "아산데스크",
       "pubDate": "2026-12-13T12:24:40+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "61d5d718e548cf87",
@@ -1390,7 +1970,7 @@
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1raktRX2VUNl9VWEliMEdrTHdpMVJ3bi1vWWZ5bmxHVkpNZGw3Z3M1dWVERWZaQlZtN2ZrNjc2MkdpSFlzOUxNOGtMa2dMQjJ4eUg0bWh5Sy1sdVlwUGw3eTF6Q29BZHFfdW9N?oc=5",
       "source": "아산데스크",
       "pubDate": "2026-12-13T11:43:07+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "6539da776da8b169",
@@ -1400,7 +1980,7 @@
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1SZGJZMmpXT3I2cVFQSDZyTGNOaVNycWpPOG5zZUFSSlQtMkktY2hCRFR6cjlBVWJ1RW5POG9Ndy0zVGlYY0Z3cUlQLWhPRkxmd3k5WE5DZmN3a0VtRDhHYXZhRzBpRm8?oc=5",
       "source": "아파트관리신문",
       "pubDate": "2026-12-13T11:37:55+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "11c42f78b71adb2d",
@@ -1410,7 +1990,7 @@
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pR3E4eDVXUE1vclVDWHQ1akZtRzRZNEgwTkhtYTJzejBkbVVPZFZNanZHY1hueVI1ZHN4WVRGdGlsdlFyNVJSLVJxc05kcXVLWldqWnZJNmFtT3NndGl0UHN0TzNnbWfSAWtBVV95cUxPalpGRjJuSUVMMW15VmYyTWkzaXhQMTFqa0RaOWF2cF9FNWM0Z2xnTnFRMzlYaUhVMW5TdWdUMTVJdjJSMWVYQnBmNTc4aHpkMmxaTzFSalR6ZWMxREdEV2FrVGVaVFNGbGViVQ?oc=5",
       "source": "아파트관리신문",
       "pubDate": "2026-12-13T08:55:12+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     },
     {
       "id": "89ee9065ab265321",
@@ -1420,87 +2000,7 @@
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5PT19SLWUxVjhXUGFTeDkwaFF5cmZBaTdaZTIxa3FLX3lBMlpqcFhNN3pIRHc2T1JCZnFyOXhvcXZBeUswRklFdlBtNTloRXFBSmFrRTdfUWhzQkRhQzMxeWNNbWMwNEHSAWtBVV95cUxObmRNcHhGUDFqQml3UnB4RjJ6ZVgtcVJNYmY3MDg0YU0tbU1DZ3l4eFhpRGVja3d1bGdMVDR6M25fVWVBcDRmdndKYVd6M25RMWUyOHlGaHh3YjJCa0VLdnpDbGNoNEpVZFRBdw?oc=5",
       "source": "아파트관리신문",
       "pubDate": "2026-12-13T08:51:18+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
-    },
-    {
-      "id": "f5637ddbf3af4aae",
-      "category": "관리·회계",
-      "title": "고마운 사람은 많아도 가까운 사람은 없는 이유",
-      "description": "",
-      "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170258",
-      "source": "한국아파트신문",
-      "pubDate": "2026-12-13T01:00:00+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
-    },
-    {
-      "id": "7ffd47c90ba76186",
-      "category": "분쟁·판례",
-      "title": "법제처 법령해석 / 사업주체의 사정으로 소유권 이전등기 완료 못했어도 주민등록 마친 후 거주하고 있다면 동대표 자격 있어",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE50eGE2bm05RGtSN0FEb29mdWhpbldIaVliUHlIWTcwT1lacklIUjdaSWtibXRPZ1pNV2VDRW5yTHI5eEhsbVF1cHJjSVN0b0twdEwyY0w5NWZFVk5iWEQ0aHpsdFFjM1HSAWtBVV95cUxQQlJHY0laUGFHWEJYSXhxRDBlTmFnZlRlTmRrRHFsSnNJaVR1Rk5QUnU4ekFWR2RzNDNpaUlFSVNIRk9sVVlVNUdETHlTS3pSczhORkJGVWxWMXlDOWU5UHlpdjVMZjVIalRiSQ?oc=5",
-      "source": "아파트관리신문",
-      "pubDate": "2026-12-13T00:36:22+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
-    },
-    {
-      "id": "1f7ba0ee1f4c918d",
-      "category": "법령·제도",
-      "title": "[인사] 국토교통부 주택건설공급과장 이유리..감사담당관 김종학",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54R0gwQklsaUNDLXZIcjI4T0RhcEdwRVlWcC1jWFVIN0VpNzMteFdCRjVmZ21XbnZLSEVGenNBem5xSlJNNjZCYUx0bEYtbmkxaVdrX05ielhWS3VjUGxUcm1kZTFPcW_SAWtBVV95cUxQNDNPWElDRXkyTmlObjJRWEY4MURjd1JQdExEdTdSVDFuUFNFVUt4eFlkTUZ3emRRVTlpM0d3bTAwemJua1lUcTdZbEoxWmtROE1jYVI4N0RnM0xNVWtqMV9MN0ZkS2R1VDdkNA?oc=5",
-      "source": "아파트관리신문",
-      "pubDate": "2026-12-12T21:43:09+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
-    },
-    {
-      "id": "d15b4224fb5b6bab",
-      "category": "관리·회계",
-      "title": "봉황이 울었다는 명봉, 그 꼬리를 찾아 나선 산행",
-      "description": "",
-      "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170257",
-      "source": "한국아파트신문",
-      "pubDate": "2026-12-12T18:00:00+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
-    },
-    {
-      "id": "b03d7fcf8accadc8",
-      "category": "법령·제도",
-      "title": "아파트 노후화에 커지는 전문관리 역할…장기수선·예방점검 중요성 부각",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ZSzUxdzJPaXhjMnNOZU5uUGhpX1k3S2ktTFFQbllucHV0ZXFURVNnejM2ZXZyY252MDI3NHQwSmNtWFc3ZlZ4YWR2ZmprUE5BN0Y0ag?oc=5",
-      "source": "이투데이",
-      "pubDate": "2026-12-12T15:00:00+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
-    },
-    {
-      "id": "336a70ddb83d9237",
-      "category": "관리·회계",
-      "title": "공정위, 아파트 관리비 올리는 사업자 입찰 담합 집중 단속",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BeXFVRTJnUE5wUFozNzlMNkdERTYxQmx1cFVjMG5NMzRzbUVyMWdEdXo5V1pvLTBzUkRTNS1qcklpTk5sd3IwSzhtQ1BVa3p3Qm5jdURRbEFZakt3bGh3SzJYUFJ6dVQt0gFsQVVfeXFMTU10OHRDUkVLb0tMR1JfZ1EzZjZYa0tRY0RLUy10bnVFVFdKRXh3aXJ1OUhfOWlVa3lhYU8wbW9UbzBBMDlmczRfeXJzazU2cTJ1QXc3Y2c5VkZMRXRnTzJ1RTlPVTEzT2dnQnVG?oc=5",
-      "source": "아파트관리신문",
-      "pubDate": "2026-12-12T09:41:21+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
-    },
-    {
-      "id": "8fd6f2272695eff1",
-      "category": "법령·제도",
-      "title": "조국, 청담동 아파트 배달 출입제한에 \"직업에 찍는 낙인\"",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8wMkJwNHB1OFhGM1NCa2o2MVk2MDMwdG1rV0hhOHQ2aHFPRG9fd1lUU2Rzd2NJRXpZTjNUYUdIWTgyaDZ3ZUJxc2kwOGFYMUJfWWx1amh4NXl5aFVmSEdWdQ?oc=5",
-      "source": "아시아경제",
-      "pubDate": "2026-12-12T09:35:48+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
-    },
-    {
-      "id": "ada9c62660c77ff2",
-      "category": "관리·회계",
-      "title": "연료비 등 관리비 9천여만원 횡령한 아파트 관리사무소장 ‘구속’",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1uTllieDB4WndkeVYyNXQ1TGk4dGZKYk5EMnpWU29yNjdQNFdHNDBWQXhrc2dKUFhWcWFqc0lIRHhzbEd2VHB6cU5jUjNiM1B3X3pNV0l5TDFwUGFaZGtsRXRDaXJ3NmfSAWtBVV95cUxOU0FiTWZGLWpzMlVVeVlESWNKNmkxdTNrRkttMUZuMWNYSDQzN0JTcTUyQkdhOTBqY3hsZlNpdHZ3X0hScHVETG01d2NvWW5mNGlDU1B5X1BwSVRGLUZIZlhNMGdVRjE0RE5vaw?oc=5",
-      "source": "아파트관리신문",
-      "pubDate": "2026-12-12T08:35:40+09:00",
-      "fetchedAt": "2026-12-17T07:58:25+09:00"
+      "fetchedAt": "2026-12-18T07:56:58+09:00"
     }
   ]
 }
